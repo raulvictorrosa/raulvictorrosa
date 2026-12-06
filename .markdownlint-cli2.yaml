@@ -1,5 +1,7 @@
-# Rules for the architecture decision records, based on the MADR project's own configuration:
+# Markdown rules for the architecture decision records, based on the MADR project's own configuration:
 # https://github.com/adr/madr/blob/develop/docs/decisions/.markdownlint.yml
+globs:
+  - "docs/**/*.md"
 config:
   default: true
   # Allow long lines. Links and sentences often do not fit in 80 characters.

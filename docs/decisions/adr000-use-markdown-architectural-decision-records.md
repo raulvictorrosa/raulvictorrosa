@@ -1,7 +1,7 @@
 ---
 status: accepted
 date: 2026-12-06
-deciders: Raul Rosa
+decision-makers: Raul Rosa
 ---
 # Use Markdown Architectural Decision Records
 
@@ -20,13 +20,13 @@ How should those decisions be recorded?
 
 ## Considered Options
 
-* [MADR](https://adr.github.io/madr/) 3.0.0, the Markdown Architectural Decision Records
+* [MADR](https://adr.github.io/madr/) 4.0.0, the Markdown Architectural Decision Records
 * [Michael Nygard's template](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions)
 * No convention: commit messages and pull request descriptions only
 
 ## Decision Outcome
 
-Chosen option: "MADR 3.0.0", because it is plain Markdown kept in the repository, it makes the
+Chosen option: "MADR 4.0.0", because it is plain Markdown kept in the repository, it makes the
 considered options and their trade-offs explicit, and its optional sections can be dropped when a
 decision is small.
 
