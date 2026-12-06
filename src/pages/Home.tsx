@@ -27,7 +27,7 @@ export default function HomePage() {
             <span>
               <b>10+ years</b> in web development
             </span>
-            <span>Portuguese, English, some Spanish</span>
+            <span>Portuguese and English</span>
           </div>
         </div>
         <img

@@ -20,14 +20,14 @@ declare module '@tanstack/react-router' {
   }
 }
 
-// biome-ignore lint/style/noNonNullAssertion: root element is guaranteed to exist
-const rootElement = document.getElementById('root')!
+const rootElement = document.getElementById('root')
 
-if (!rootElement.innerHTML) {
-  const root = ReactDOM.createRoot(rootElement)
-  root.render(
-    <StrictMode>
-      <RouterProvider router={router} />
-    </StrictMode>,
-  )
+if (!rootElement) {
+  throw new Error('Root element not found')
 }
+
+ReactDOM.createRoot(rootElement).render(
+  <StrictMode>
+    <RouterProvider router={router} />
+  </StrictMode>,
+)

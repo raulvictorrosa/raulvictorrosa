@@ -216,5 +216,4 @@ export const courses = [
 export const languages = [
   ['Portuguese', 'Native'],
   ['English', 'Full professional'],
-  ['Spanish', 'Limited working'],
 ]
