@@ -1,7 +1,5 @@
 # Rules for the decision records, based on the MADR project's own configuration:
 # https://github.com/adr/madr/blob/develop/docs/decisions/.markdownlint.yml
-# A configuration file in a folder replaces the one in the repository root for that folder,
-# so the rules of the root are repeated here.
 config:
   default: true
   # Allow long lines. Links and sentences often do not fit in 80 characters.

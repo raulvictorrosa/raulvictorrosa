@@ -1,5 +1,4 @@
 # Markdown rules for the project's Markdown files: the root ones and everything in docs.
-# The decision records have their own rules in docs/decisions.
 globs:
   - "*.md"
   - "docs/**/*.md"
