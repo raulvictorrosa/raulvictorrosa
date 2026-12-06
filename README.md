@@ -6,10 +6,10 @@
 
 ## 🚀 About Me
 
-I'm a passionate **React Developer** with over **8 years of experience** building modern web applications. I started my career in 2015 and have since worked with various technologies in the React ecosystem. I'm highly adaptable, always eager to learn new technologies, and comfortable working both independently and in collaborative team environments.
+I'm a **Senior Frontend Engineer** with over **10 years of experience** in web development. I started my career in 2015 and have since worked with various technologies in the React ecosystem. I'm highly adaptable, always eager to learn new technologies, and comfortable working both independently and in collaborative team environments.
 
-- 🌍 Based in **Brazil**
-- 💼 Currently working as a **React Developer** at [Bosch Portugal](https://www.linkedin.com/company/bosch-portugal)
+- 🌍 Based in **Lisbon, Portugal**
+- 💼 Currently working as a **Frontend Engineer** at [Bosch Portugal](https://www.linkedin.com/company/bosch-portugal)
 - 🎯 Specializing in **React**, **Next.js**, **TypeScript**, and **Modern Web Development**
 - 🌱 Always learning and exploring new technologies
 - ⚡ Fun fact: I love transforming Figma designs into pixel-perfect, accessible components
@@ -56,28 +56,28 @@ I'm a passionate **React Developer** with over **8 years of experience** buildin
 
 ## 💼 Professional Experience
 
-**React Developer** @ [Bosch Portugal](https://www.linkedin.com/company/bosch-portugal) *(Apr 2023 - Present)*
-- Currently working on PRO360 and DIY projects within the Bosch ecosystem
-- Designing and implementing responsive user interfaces using React
-- Building user-centric solutions for DIY enthusiasts with enhanced user experience
-- Ensuring seamless integration with backend services and optimizing application performance
+**Frontend Engineer, DIY** @ [Bosch Portugal](https://www.linkedin.com/company/bosch-portugal) *(Mar 2025 - Present)*
+- Customer web portals for MyBosch and MyDremel
+- Design system, accessibility and a generated REST client
 
-**Advanced Technician React Developer** @ [Capgemini Engineering](https://www.linkedin.com/company/72092703/) *(Jan 2022 - Mar 2023)*
-- Developed Vodafone's V-Hub platform—a digital advisory service for SMEs
-- Created interactive and responsive web components using React
-- Ensured accessibility and performance optimization across devices and browsers
-- Delivered user-friendly experiences for over 5 million users across Europe and Africa
+**Frontend Engineer, PRO360** @ [Bosch Portugal](https://www.linkedin.com/company/bosch-portugal) *(Apr 2023 - Feb 2025)*
+- Promotions platform for dealers in several countries, plus its back-office app
+- Led the migration from Create React App to React Router + Vite
+
+**Advanced Technician, React Developer** @ [Capgemini Engineering](https://www.linkedin.com/company/72092703/) *(Jan 2022 - Mar 2023)*
+- Vodafone's V-Hub, a digital advice service for small businesses with over 5 million users across Europe and Africa
 
 **Previous Roles:**
 - **React Developer** @ [Foton Tech](https://www.linkedin.com/company/foton-tech) *(Jun 2021 - Dec 2021)*
 - **Full-stack Developer** @ Buddemeyer *(Dec 2017 - May 2021)*
-- **Front-end Developer** @ Various Companies *(2015 - 2017)*
+- **Web Developer** @ Mutech *(Mar 2017 - Mar 2018)*
+- **Web Developer** @ Xthor *(May 2015 - Apr 2016)*
 
 ## 🎓 Education
 
-- **Bachelor in Computer Science** - Universidade Anhembi Morumbi *(2012 - 2016)*
-- **Full Stack Web Development Bootcamp** - Ironhack *(2019)*
-- **Advanced React Patterns** - Kent C. Dodds *(2020)*
+- **Bachelor's degree in Information Systems** - University of the State of Santa Catarina (UDESC) *(2015 - 2022)*
+- **Complete Next.js with React & Node** - Udemy *(2020)*
+- **React Nanodegree** - Udacity *(2018)*
 
 ## 📫 Get in Touch
 

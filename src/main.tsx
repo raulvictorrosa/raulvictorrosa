@@ -4,7 +4,15 @@ import ReactDOM from 'react-dom/client'
 import { routeTree } from './routeTree.gen'
 import './index.css'
 
-const router = createRouter({ routeTree })
+const router = createRouter({
+  routeTree,
+  scrollRestoration: true,
+  // Animate page changes only. The technology filter and hash links change
+  // the search or hash of the same page and must not cross-fade it.
+  defaultViewTransition: {
+    types: ({ pathChanged }) => (pathChanged ? ['page'] : false),
+  },
+})
 
 declare module '@tanstack/react-router' {
   interface Register {

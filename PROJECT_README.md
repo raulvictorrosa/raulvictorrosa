@@ -1,27 +1,24 @@
 # Raul Victor Rosa - Portfolio
 
-A modern, responsive portfolio website built with React, Vite, TanStack Router, and Shadcn UI.
+A responsive portfolio website built with React, Vite and TanStack Router.
 
 ## 🚀 Tech Stack
 
-- **Framework**: React 18 with TypeScript
+- **Framework**: React 19 with TypeScript
 - **Build Tool**: Vite
 - **Routing**: TanStack Router
-- **UI Components**: Shadcn UI
-- **Styling**: Tailwind CSS
-- **Icons**: Lucide React
+- **Styling**: Tailwind CSS v4
+- **UI Components**: shadcn/ui (Radix)
+- **Icons**: Lucide
 - **Code Quality**: Biome (linting & formatting)
 - **Package Manager**: Bun
 
 ## ✨ Features
 
-- 🎨 Modern, clean design with gradient accents
-- 🌓 Light and dark theme support
-- 📱 Fully responsive (mobile, tablet, desktop)
-- ⚡ Lightning-fast performance with Vite
-- 🎯 Type-safe routing with TanStack Router
-- ♿ Accessible components from Shadcn UI
-- 🎭 Smooth animations and transitions
+- 🌓 Light, dark and system theme
+- 📱 Responsive layout
+- 🔎 Technology filter shareable through the URL
+- ♿ Keyboard friendly, with WCAG AA colour contrast
 
 ## 🛠️ Getting Started
 
@@ -62,40 +59,20 @@ bun dev
 
 ```
 src/
-├── components/        # Reusable components
-│   ├── ui/            # Shadcn UI components
-│   ├── theme-provider.tsx
-│   └── theme-toggle.tsx
-├── data/              # Portfolio data
-│   └── portfolio.ts
-├── lib/               # Utility functions
-│   └── utils.ts
+├── components/        # Navigation, footer, theme toggle, technology filter
+│   └── ui/            # shadcn/ui components
+├── data/portfolio.ts  # Site content
 ├── pages/             # Page components
-│   └── Home.tsx
 ├── routes/            # TanStack Router routes
-│   ├── __root.tsx
-│   └── index.tsx
-├── index.css          # Global styles
+├── index.css          # Global styles and theme tokens
 └── main.tsx           # App entry point
 ```
 
 ## 🎨 Customization
 
-### Update Your Information
-
-Edit `src/data/portfolio.ts` to update:
-- Personal information
-- Skills and expertise
-- Work experience
-- Education
-
-### Modify Theme Colors
-
-Edit `src/index.css` to customize the color scheme for light and dark themes.
-
-### Add New Sections
-
-Create new components in `src/pages/Home.tsx` or create separate page components.
+- Content: `src/data/portfolio.ts` (headline and intro live in `src/pages/Home.tsx`)
+- Theme colours: the custom properties at the top of `src/index.css`
+- Résumé: `public/raul-rosa-resume.pdf`
 
 ## 🚀 Deployment
 
@@ -103,7 +80,7 @@ Create new components in `src/pages/Home.tsx` or create separate page components
 
 1. Push your code to GitHub
 2. Import project to [Vercel](https://vercel.com)
-3. Vercel will automatically detect Vite and deploy
+3. Vercel detects Vite; `vercel.json` rewrites every route to `index.html`
 
 ### Netlify
 

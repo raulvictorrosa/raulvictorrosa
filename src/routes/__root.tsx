@@ -1,26 +1,31 @@
-import { createRootRoute, Outlet } from '@tanstack/react-router'
-import { TanStackRouterDevtools } from '@tanstack/router-devtools'
+import { createRootRoute, Link, Outlet } from '@tanstack/react-router'
+import { TanStackRouterDevtools } from '@tanstack/react-router-devtools'
+import { Footer } from '@/components/footer'
 import { Navigation } from '@/components/navigation'
-import { ThemeProvider } from '@/components/theme-provider'
 
 export const Route = createRootRoute({
   component: () => (
-    <ThemeProvider defaultTheme="dark" storageKey="portfolio-theme">
-      <div className="min-h-screen flex flex-col">
-        <Navigation />
-        <main role="main" className="flex-1">
-          <Outlet />
-        </main>
-        <footer role="contentinfo" className="border-t bg-muted/30 backdrop-blur-sm">
-          <div className="container py-8 text-center">
-            <p className="text-sm text-muted-foreground">
-              © {new Date().getFullYear()} Raul Victor Rosa. Built with React, TanStack Router, and
-              Shadcn UI.
-            </p>
-          </div>
-        </footer>
-      </div>
+    <>
+      <a
+        className="absolute -top-24 left-4 z-10 rounded-lg bg-background px-4 py-2.5 focus:top-2"
+        href="#main"
+      >
+        Skip to content
+      </a>
+      <Navigation />
+      <main className="wrap flex-1" id="main" tabIndex={-1}>
+        <Outlet />
+      </main>
+      <Footer />
       {import.meta.env.DEV && <TanStackRouterDevtools />}
-    </ThemeProvider>
+    </>
+  ),
+  notFoundComponent: () => (
+    <section className="pt-14">
+      <h1>Page not found</h1>
+      <p className="mt-5 text-[1.3rem]">
+        <Link to="/">Go to the home page</Link>
+      </p>
+    </section>
   ),
 })

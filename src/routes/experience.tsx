@@ -1,6 +1,8 @@
 import { createFileRoute } from '@tanstack/react-router'
-import Experience from '@/pages/Experience'
+import { validateTech } from '@/components/tech'
+import ExperiencePage from '@/pages/Experience'
 
 export const Route = createFileRoute('/experience')({
-  component: Experience,
+  validateSearch: validateTech,
+  component: () => <ExperiencePage pick={Route.useSearch().t} />,
 })
