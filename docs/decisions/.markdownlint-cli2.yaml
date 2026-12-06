@@ -1,5 +1,8 @@
-# Same rules as the root, but allow repeated headings. The chosen option is often also the title of the record.
+# Rules for the decision records. A configuration file in a folder replaces the one in the
+# repository root for that folder, so the rules of the root are repeated here.
 config:
   default: true
+  # Allow long lines. Links and sentences often do not fit in 80 characters.
   MD013: false
+  # Allow repeated headings. The chosen option is often also the title of the record.
   MD024: false
