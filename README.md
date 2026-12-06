@@ -113,4 +113,4 @@ I'm a **Senior Frontend Engineer** with over **10 years of experience** in web d
 
 ---
 
-> **Note:** Looking for the project documentation? Check out [PROJECT_README.md](./PROJECT_README.md)
+> **Note:** Looking for the project documentation? Check out [docs/project-overview.md](./docs/project-overview.md)

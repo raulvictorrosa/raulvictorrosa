@@ -52,10 +52,12 @@ bun dev
 ## 📝 Available Scripts
 
 - `bun dev` - Start development server
-- `bun build` - Build for production
+- `bun typecheck` - Type-check the app and the Vite configuration
+- `bun run build` - Type-check and build for production
 - `bun preview` - Preview production build
 - `bun lint` - Run Biome linter
 - `bun lint:fix` - Fix linting issues
+- `bun lint:docs` - Lint the Markdown files
 - `bun format` - Format code with Biome
 
 ## 📁 Project Structure
@@ -87,13 +89,13 @@ src/
 
 ### Netlify
 
-1. Build the project: `bun build`
+1. Build the project: `bun run build`
 2. Deploy the `dist` folder to Netlify
 
 ### Manual
 
 ```bash
-bun build
+bun run build
 ```
 
 Upload the `dist` folder to your hosting provider.
