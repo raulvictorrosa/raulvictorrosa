@@ -1,0 +1,5 @@
+# Same rules as the root, but allow repeated headings. The chosen option is often also the title of the record.
+config:
+  default: true
+  MD013: false
+  MD024: false
