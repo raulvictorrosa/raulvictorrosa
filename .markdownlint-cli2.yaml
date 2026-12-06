@@ -1,0 +1,5 @@
+# Markdown rules for the project's Markdown files.
+config:
+  default: true
+  # Allow long lines. Links and sentences often do not fit in 80 characters.
+  MD013: false
