@@ -29,22 +29,25 @@ A responsive portfolio website built with React, Vite and TanStack Router.
 ### Installation
 
 1. Clone the repository:
+
 ```bash
 git clone https://github.com/raulvictorrosa/raulvictorrosa.git
 cd raulvictorrosa
 ```
 
-2. Install dependencies:
+1. Install dependencies:
+
 ```bash
 bun install
 ```
 
-3. Start the development server:
+1. Start the development server:
+
 ```bash
 bun dev
 ```
 
-4. Open [http://localhost:5173](http://localhost:5173) in your browser
+1. Open [http://localhost:5173](http://localhost:5173) in your browser
 
 ## 📝 Available Scripts
 
@@ -57,7 +60,7 @@ bun dev
 
 ## 📁 Project Structure
 
-```
+```text
 src/
 ├── components/        # Navigation, footer, theme toggle, technology filter
 │   └── ui/            # shadcn/ui components
@@ -102,7 +105,8 @@ This project is open source and available under the MIT License.
 ## 👤 Contact
 
 Raul Victor Rosa
-- Email: raulvictorrosa@gmail.com
+
+- Email: <raulvictorrosa@gmail.com>
 - LinkedIn: [raulvictorrosa](https://www.linkedin.com/in/raulvictorrosa)
 - GitHub: [@raulvictorrosa](https://github.com/raulvictorrosa)
 - Twitter: [@rauulrosa](https://twitter.com/rauulrosa)

@@ -1,4 +1,5 @@
 # Hi there, I'm Raul Victor Rosa! 👋
+<!-- markdownlint-disable MD033 -->
 
 <div align="center">
   <img src="https://github.com/raulvictorrosa.png" width="150" style="border-radius: 50%;" alt="Raul Victor Rosa"/>
@@ -17,6 +18,7 @@ I'm a **Senior Frontend Engineer** with over **10 years of experience** in web d
 ## 🛠️ Tech Stack
 
 ### Most Confident With
+
 ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
@@ -24,6 +26,7 @@ I'm a **Senior Frontend Engineer** with over **10 years of experience** in web d
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 ### Frontend
+
 ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Styled Components](https://img.shields.io/badge/-Styled_Components-DB7093?style=flat-square&logo=styled-components&logoColor=white)
@@ -32,6 +35,7 @@ I'm a **Senior Frontend Engineer** with over **10 years of experience** in web d
 ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
 
 ### Tools & Platforms
+
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
@@ -39,6 +43,7 @@ I'm a **Senior Frontend Engineer** with over **10 years of experience** in web d
 ![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
 ### Currently Learning
+
 ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![Backend Development](https://img.shields.io/badge/-Backend_Development-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
@@ -57,17 +62,21 @@ I'm a **Senior Frontend Engineer** with over **10 years of experience** in web d
 ## 💼 Professional Experience
 
 **Frontend Engineer, DIY** @ [Bosch Portugal](https://www.linkedin.com/company/bosch-portugal) *(Mar 2025 - Present)*
+
 - Customer web portals for MyBosch and MyDremel
 - Design system, accessibility and a generated REST client
 
 **Frontend Engineer, PRO360** @ [Bosch Portugal](https://www.linkedin.com/company/bosch-portugal) *(Apr 2023 - Feb 2025)*
+
 - Promotions platform for dealers in several countries, plus its back-office app
 - Led the migration from Create React App to React Router + Vite
 
 **Advanced Technician, React Developer** @ [Capgemini Engineering](https://www.linkedin.com/company/72092703/) *(Jan 2022 - Mar 2023)*
+
 - Vodafone's V-Hub, a digital advice service for small businesses with over 5 million users across Europe and Africa
 
 **Previous Roles:**
+
 - **React Developer** @ [Foton Tech](https://www.linkedin.com/company/foton-tech) *(Jun 2021 - Dec 2021)*
 - **Full-stack Developer** @ Buddemeyer *(Dec 2017 - May 2021)*
 - **Web Developer** @ Mutech *(Mar 2017 - Mar 2018)*
