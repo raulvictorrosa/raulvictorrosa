@@ -13,6 +13,7 @@
         "radix-ui": "1.8.2",
         "react": "19.3.1",
         "react-dom": "19.3.1",
+        "simple-icons": "^16.40.0",
         "tailwindcss": "4.3.5",
       },
       "devDependencies": {
@@ -693,6 +694,8 @@
     "seroval": ["seroval@1.8.5", "", {}, "sha512-irQd4C+TzC1r9C1I7+O8mPwCW3FJPDqqRBCz/XamXfDu4M2cheeonpVjZeOD9T0hi7WeQez6J3g0TB1eo5SJjA=="],
 
     "seroval-plugins": ["seroval-plugins@1.8.1", "", { "peerDependencies": { "seroval": "^1.8.0" } }, "sha512-4sKSORDRE0pGQdOzaJidLHCHfAR1vQy4LgUe88Q3osb5pF/vbrrTnkSh6cJtjsoAFB6du+OeGzuiFiAz0hgGjg=="],
+
+    "simple-icons": ["simple-icons@16.40.0", "", {}, "sha512-mR75mzXiX1woDbERaCYfDOn9/AuneWb0c4N+fLjqi5foLEz7HT4nYJfXZD1p8qwbFRVYvMAGHkc7ME4TnDCQyA=="],
 
     "slash": ["slash@5.1.0", "", {}, "sha512-ZA6oR3T/pEyuqwMgAKT0/hAv8oAXckzbkmR0UkUosQ+Mc4RxGoJkRmwHgHufaenlyAgE1Mxgpdcrf75y6XcnDg=="],
 
