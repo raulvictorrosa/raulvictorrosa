@@ -1,4 +1,3 @@
-// Public content only. Source: shiki career and Lattes notes.
 export const jobs = [
   {
     id: 'diy',
