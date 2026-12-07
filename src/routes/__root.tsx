@@ -1,10 +1,11 @@
-import { createRootRoute, Link, Outlet } from '@tanstack/react-router'
+import { createRootRoute, Outlet } from '@tanstack/react-router'
 import { TanStackRouterDevtools } from '@tanstack/react-router-devtools'
 import { Footer } from '@/components/footer'
 import { Navigation } from '@/components/navigation'
+import { NotFound } from '@/pages/NotFound'
 
-export const Route = createRootRoute({
-  component: () => (
+function RootLayout() {
+  return (
     <>
       <a
         className="absolute -top-24 left-4 z-10 rounded-lg bg-background px-4 py-2.5 focus:top-2"
@@ -19,13 +20,10 @@ export const Route = createRootRoute({
       <Footer />
       {import.meta.env.DEV && <TanStackRouterDevtools />}
     </>
-  ),
-  notFoundComponent: () => (
-    <section className="pt-14">
-      <h1>Page not found</h1>
-      <p className="mt-5 text-[1.3rem]">
-        <Link to="/">Go to the home page</Link>
-      </p>
-    </section>
-  ),
+  )
+}
+
+export const Route = createRootRoute({
+  component: RootLayout,
+  notFoundComponent: NotFound,
 })
