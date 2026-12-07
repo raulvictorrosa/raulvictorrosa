@@ -59,7 +59,7 @@ export function ThemeToggle() {
           value={value}
           aria-label={label}
           title={label}
-          className="size-11 min-w-11 rounded-[7px] px-0 text-muted-foreground hover:text-foreground data-[state=on]:bg-foreground data-[state=on]:text-background [&_svg:not([class*='size-'])]:size-5"
+          className="size-11 min-w-11 rounded-[7px] px-0 text-muted-foreground hover:text-foreground data-[state=on]:bg-primary data-[state=on]:text-primary-foreground [&_svg:not([class*='size-'])]:size-5"
         >
           <Icon aria-hidden="true" />
         </ToggleGroupItem>
