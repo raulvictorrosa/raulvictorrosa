@@ -8,8 +8,7 @@
     "vscode-icons-team.vscode-icons",
 
     // Linting / Formatting
-    "esbenp.prettier-vscode",
-    "dbaeumer.vscode-eslint",
+    "biomejs.biome",
     "editorconfig.editorconfig",
     "yoavbls.pretty-ts-errors",
     "sonarsource.sonarlint-vscode",
