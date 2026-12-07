@@ -29,7 +29,12 @@ export function ThemeToggle() {
     const media = window.matchMedia('(prefers-color-scheme: dark)')
     const apply = () => {
       const system = media.matches ? 'dark' : 'light'
-      document.documentElement.dataset.theme = mode === 'system' ? system : mode
+      const theme = mode === 'system' ? system : mode
+      document.documentElement.dataset.theme = theme
+      // The favicon follows the site theme, which the browser cannot see by itself
+      document
+        .querySelector<HTMLLinkElement>('link[rel="icon"][type="image/svg+xml"]')
+        ?.setAttribute('href', `/favicon-${theme}.svg`)
     }
 
     apply()
