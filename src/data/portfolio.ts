@@ -66,7 +66,7 @@ export const jobs = [
     weight: 15,
     plain: 'A digital advice service for small businesses, with over five million users across Europe and Africa.',
     more: [
-      'Built React and TypeScript components with Gatsby, Contentful, GraphQL and styled-components.',
+      "Built React and TypeScript components for Vodafone's V-Hub sites, using Gatsby, Contentful, GraphQL and styled-components.",
       'Turned Figma designs into responsive components.',
       'Wrote unit and component tests with Jest and Testing Library.',
       'Took part in technical interviews and guided colleagues on technology choices.',
@@ -112,9 +112,9 @@ export const jobs = [
     weight: 41,
     plain: 'Internal systems for the company’s stores and back office.',
     more: [
-      "Built a pre-sale web app (Next.js, Node.js and SQL) used in the stores: staff scanned product barcodes to create pre-sales stored directly in the ERP's database (TOTVS Protheus), so no import step was needed.",
+      "Built a pre-sale web app (Next.js, Node.js and SQL) used in the stores: staff scanned product barcodes to create pre-sales that were stored directly in the ERP's database (TOTVS Protheus), so no import step was needed.",
       "Developed features for, and maintained, the stores' internal portal (PHP, JavaScript and MySQL), used for stock, inventory and billing routines.",
-      'Made updates to custom Protheus code, such as adapting a product search screen to a platform upgrade and adjusting the invoice (NF-e) routine.',
+      'Made updates to custom Protheus (TOTVS ERP) code, such as adapting a product search screen to a platform upgrade and adjusting the invoice (NF-e) routine.',
       'Prototyped a React dashboard fed in real time by a serial scale, using Node.js and Socket.IO.',
       'Introduced version control: imported the Protheus sources and the stores portal into Git, set up GitLab CI, and documented branching and commit conventions.',
     ],
@@ -142,9 +142,9 @@ export const jobs = [
     weight: 13,
     plain: 'Websites that clients could update by themselves.',
     more: [
-      'Developed more than 7 custom WordPress themes from PSD designs with Sass and Grunt, for clients such as a supermarket, a dental clinic and a labor union.',
-      'Created reusable plugins for testimonials, offers, departments and galleries, so clients could manage their own content.',
-      'Built content-managed pages with Advanced Custom Fields and Contact Form 7, with SEO and analytics.',
+      'Developed more than 7 custom WordPress themes from design files (PSD), using PHP, Sass and Grunt, for clients in different industries, such as a supermarket, a dental clinic and a labor union.',
+      'Created reusable WordPress plugins for testimonials, offers, departments and galleries, so clients could manage their own content.',
+      'Built content-managed pages with Advanced Custom Fields and Contact Form 7, with SEO and analytics integrations (Yoast SEO and Google Analytics).',
     ],
     tech: ['WordPress', 'PHP', 'JavaScript', 'Sass', 'Grunt', 'Advanced Custom Fields'],
   },
