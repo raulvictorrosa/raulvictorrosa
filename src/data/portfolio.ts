@@ -7,7 +7,7 @@ export const jobs = [
     when: 'Mar 2025 – Present',
     where: 'Lisbon, remote',
     weight: 21,
-    plain: 'Customer web portals for two Bosch brands, MyBosch and MyDremel.',
+    plain: 'Customer web portals for Bosch and Dremel: MyBosch and MyDremel.',
     more: [
       'Introduced a generated REST client (Orval + React Query) and kept the toolchain up to date through major upgrades.',
       'Built a local design system with Storybook and moved key pages to the company-wide component library.',
@@ -198,7 +198,6 @@ export const picks = [
   'Vitest',
   'Storybook',
   'Node.js',
-  'React Native',
   'WordPress',
 ] as const
 
@@ -206,7 +205,7 @@ export type Pick = (typeof picks)[number]
 
 export const courses = [
   ['Complete Next.js with React & Node', 'Udemy · 60 h', '2020'],
-  ['React Nanodegree', 'Udacity', '2018'],
+  ['React Developer Nanodegree', 'Udacity', '2018'],
   ['Learn Node', 'Wes Bos · 10 h', '2018'],
   ['English Language Proficiency', 'TopWay English School · 214 h', '2014 – 2017'],
   ['Web Programmer', 'Senac · 240 h', '2013'],

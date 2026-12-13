@@ -86,7 +86,7 @@ I'm a **Senior Frontend Engineer** with over **10 years of experience** in web d
 
 - **Bachelor's degree in Information Systems** - University of the State of Santa Catarina (UDESC) *(2015 - 2022)*
 - **Complete Next.js with React & Node** - Udemy *(2020)*
-- **React Nanodegree** - Udacity *(2018)*
+- **React Developer Nanodegree** - Udacity *(2018)*
 
 ## 📫 Get in Touch
 
