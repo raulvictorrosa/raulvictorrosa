@@ -40,7 +40,7 @@ export default function SkillsPage({ pick }: { pick?: Pick }) {
       </div>
 
       <div className="mt-12">
-        {areas.map(([title, text, proof, tools]) => (
+        {areas.map(({ title, text, proof, tools }) => (
           <div className="grid gap-4 border-t py-8 wide:grid-cols-[340px_1fr] wide:gap-10" key={title}>
             <h2 className="m-0 text-[1.3rem] wide:m-0">{title}</h2>
             <div>

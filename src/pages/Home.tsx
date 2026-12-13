@@ -60,7 +60,7 @@ export default function HomePage() {
       </div>
 
       <h2>What I can do for your team</h2>
-      {areas.slice(0, 3).map(([title, text, proof]) => (
+      {areas.slice(0, 3).map(({ title, text, proof }) => (
         <div className="grid gap-4 border-t py-8 wide:grid-cols-[340px_1fr] wide:gap-10" key={title}>
           <h3>{title}</h3>
           <div>
