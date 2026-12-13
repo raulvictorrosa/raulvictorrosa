@@ -13,7 +13,9 @@ export function Navigation() {
   return (
     <header className="border-b">
       <div className="mx-auto flex min-h-[68px] w-full max-w-[1080px] flex-wrap items-center gap-x-2 gap-y-1 px-4 py-2 wide:px-6 wide:py-0">
-        <strong className="mr-auto font-display text-[1.15rem]">Raul Rosa</strong>
+        <Link to="/" className="mr-auto font-bold font-display text-[1.15rem] text-foreground no-underline">
+          Raul Rosa
+        </Link>
         <nav
           aria-label="Main"
           className="order-2 flex w-full flex-wrap justify-between wide:order-none wide:w-auto wide:justify-start wide:gap-1"

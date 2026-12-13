@@ -68,6 +68,20 @@
   padding-inline: 1.5rem;
 }
 
+/* The item a URL hash points to: outlined, then faded out. */
+@utility linked {
+  outline: 2px solid transparent;
+  outline-offset: 8px;
+  animation: linked 5s ease-out;
+}
+
+@keyframes linked {
+  0%,
+  70% {
+    outline-color: var(--primary);
+  }
+}
+
 @layer base {
   * {
     border-color: var(--border);

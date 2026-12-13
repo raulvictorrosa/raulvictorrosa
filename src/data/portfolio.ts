@@ -136,31 +136,31 @@ export const jobs = [
   },
 ];
 
-export const areas: [title: string, text: string, proof: string, tools: string[]][] = [
-  [
-    'I build web apps people use every day',
-    'Screens that load, respond and work on any device, for customers and for internal teams.',
-    'Dealer promotions and consumer portals at Bosch; Vodafone V-Hub.',
-    ['React', 'TypeScript', 'JavaScript', 'Next.js', 'React Router', 'React Query', 'Redux Toolkit', 'GraphQL'],
-  ],
-  [
-    'I keep products easy to change',
-    'Upgrades and migrations without stopping the product, with tests that catch mistakes before users do.',
-    'Led a framework migration and moved a test suite to a newer tool at Bosch.',
-    ['Vitest', 'Jest', 'Testing Library', 'Vite', 'Orval', 'ESLint', 'GitLab CI', 'Git'],
-  ],
-  [
-    'I make interfaces consistent and accessible',
-    'Shared building blocks so pages look alike, and screens that work with keyboard and assistive technology.',
-    'Local design system and accessibility improvements in the DIY portals.',
-    ['Storybook', 'Design systems', 'Accessibility', 'Tailwind CSS', 'styled-components', 'Chakra UI', 'Figma'],
-  ],
-  [
-    'I use AI tools with guardrails',
-    'AI coding agents speed up daily work, always behind tests and human code review.',
-    'Architecture Decision Records in the repositories give people and agents the context behind decisions.',
-    ['Claude Code', 'GitHub Copilot'],
-  ],
+export const areas = [
+  {
+    title: 'I build web apps people use every day',
+    text: 'Screens that load, respond and work on any device, for customers and for internal teams.',
+    proof: 'Dealer promotions and consumer portals at Bosch; Vodafone V-Hub.',
+    tools: ['React', 'TypeScript', 'JavaScript', 'Next.js', 'React Router', 'React Query', 'Redux Toolkit', 'GraphQL'],
+  },
+  {
+    title: 'I keep products easy to change',
+    text: 'Upgrades and migrations without stopping the product, with tests that catch mistakes before users do.',
+    proof: 'Led a framework migration and moved a test suite to a newer tool at Bosch.',
+    tools: ['Vitest', 'Jest', 'Testing Library', 'Vite', 'Orval', 'ESLint', 'GitLab CI', 'Git'],
+  },
+  {
+    title: 'I make interfaces consistent and accessible',
+    text: 'Shared building blocks so pages look alike, and screens that work with keyboard and assistive technology.',
+    proof: 'Local design system and accessibility improvements in the DIY portals.',
+    tools: ['Storybook', 'Design systems', 'Accessibility', 'Tailwind CSS', 'styled-components', 'Chakra UI', 'Figma'],
+  },
+  {
+    title: 'I use AI tools with guardrails',
+    text: 'AI coding agents speed up daily work, always behind tests and human code review.',
+    proof: 'Architecture Decision Records in the repositories give people and agents the context behind decisions.',
+    tools: ['Claude Code', 'GitHub Copilot'],
+  },
 ];
 
 export const picks = [
@@ -177,14 +177,14 @@ export const picks = [
 export type Pick = (typeof picks)[number];
 
 export const courses = [
-  ['Complete Next.js with React & Node', 'Udemy · 60 h', '2020'],
-  ['React Developer Nanodegree', 'Udacity', '2018'],
-  ['Learn Node', 'Wes Bos · 10 h', '2018'],
-  ['English Language Proficiency', 'TopWay English School · 214 h', '2014 – 2017'],
-  ['Web Programmer', 'Senac · 240 h', '2013'],
+  { id: 'nextjs', name: 'Complete Next.js with React & Node', school: 'Udemy · 60 h', year: '2020' },
+  { id: 'react-nanodegree', name: 'React Developer Nanodegree', school: 'Udacity', year: '2018' },
+  { id: 'learn-node', name: 'Learn Node', school: 'Wes Bos · 10 h', year: '2018' },
+  { id: 'english', name: 'English Language Proficiency', school: 'TopWay English School · 214 h', year: '2014 – 2017' },
+  { id: 'web-programmer', name: 'Web Programmer', school: 'Senac · 240 h', year: '2013' },
 ];
 
 export const languages = [
-  ['Portuguese', 'Native'],
-  ['English', 'Full professional'],
+  { name: 'Portuguese', level: 'Native' },
+  { name: 'English', level: 'Full professional' },
 ];
