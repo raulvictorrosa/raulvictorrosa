@@ -1,4 +1,7 @@
 # Markdown rules for the project's Markdown files.
+globs:
+  - "*.md"
+  - "docs/**/*.md"
 config:
   default: true
   # Allow long lines. Links and sentences often do not fit in 80 characters.

@@ -8,15 +8,10 @@
     "vscode-icons-team.vscode-icons",
 
     // Linting / Formatting
-    "esbenp.prettier-vscode",
-    "dbaeumer.vscode-eslint",
+    "biomejs.biome",
     "editorconfig.editorconfig",
     "yoavbls.pretty-ts-errors",
     "sonarsource.sonarlint-vscode",
-    "styled-components.vscode-styled-components",
-
-    // Testing
-    "orta.vscode-jest",
 
     // Showing todo comments
     "exodiusstudios.comment-anchors",
@@ -27,6 +22,6 @@
 
     // Syntax highlight
     "webben.browserslist",
-    "mikestead.dotenv",
+    "mikestead.dotenv"
   ]
 }

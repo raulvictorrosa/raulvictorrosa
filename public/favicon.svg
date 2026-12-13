@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    .bg { fill: #2146e0 }
+    .fg { fill: #fff }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #8aa2ff }
+      .fg { fill: #0a0f24 }
+    }
+  </style>
+  <rect class="bg" width="64" height="64" rx="14" />
+  <text class="fg" x="32" y="46" text-anchor="middle" font-family="Bricolage Grotesque, Arial Black, Arial, sans-serif" font-size="38" font-weight="800">RR</text>
+</svg>

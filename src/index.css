@@ -1,0 +1,149 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+:root {
+  --background: #fff;
+  --foreground: #0d1330;
+  --muted: #f1f3fb;
+  --muted-foreground: #4a5273;
+  --accent: #f1f3fb;
+  --accent-foreground: #0d1330;
+  --secondary: #f1f3fb;
+  --secondary-foreground: #0d1330;
+  --border: #dde1ee;
+  /* Control borders: above 3:1 against both surfaces */
+  --input: #7d86a8;
+  --primary: #2146e0;
+  --primary-foreground: #fff;
+  --ring: #2146e0;
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --background: #0a0f24;
+  --foreground: #eef0fa;
+  --muted: #131a38;
+  --muted-foreground: #a9b0d0;
+  --accent: #131a38;
+  --accent-foreground: #eef0fa;
+  --secondary: #131a38;
+  --secondary-foreground: #eef0fa;
+  --border: #252d4f;
+  --input: #6875a8;
+  --primary: #8aa2ff;
+  --primary-foreground: #0a0f24;
+  --ring: #8aa2ff;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-ring: var(--ring);
+}
+
+@theme {
+  --font-sans: 'Atkinson Hyperlegible Next', system-ui, sans-serif;
+  --font-display: 'Bricolage Grotesque', 'Atkinson Hyperlegible Next', sans-serif;
+  /* 761px: two-column layouts; 901px: horizontal career bar */
+  --breakpoint-wide: 47.5625rem;
+  --breakpoint-xwide: 56.3125rem;
+}
+
+@utility wrap {
+  width: 100%;
+  max-width: 1080px;
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+
+  body {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+  }
+
+  #root {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+  }
+
+  ::selection {
+    background: var(--primary);
+    color: var(--primary-foreground);
+  }
+
+  a {
+    color: var(--primary);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 3px;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    text-wrap: balance;
+  }
+
+  h1 {
+    font-size: clamp(2.4rem, 6vw, 4.6rem);
+    font-weight: 800;
+  }
+
+  h2 {
+    margin-block: 52px 20px;
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+
+    @variant wide {
+      margin-top: 72px;
+    }
+  }
+
+  h3 {
+    font-size: 1.3rem;
+  }
+
+  p,
+  li {
+    text-wrap: pretty;
+  }
+}
+
+/* Page transitions come from the browser's View Transitions API. */
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none;
+  }
+}
