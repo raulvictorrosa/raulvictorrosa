@@ -177,11 +177,11 @@ export const picks = [
 export type Pick = (typeof picks)[number];
 
 export const courses = [
-  ['Complete Next.js with React & Node', 'Udemy · 60 h', '2020'],
-  ['React Developer Nanodegree', 'Udacity', '2018'],
-  ['Learn Node', 'Wes Bos · 10 h', '2018'],
-  ['English Language Proficiency', 'TopWay English School · 214 h', '2014 – 2017'],
-  ['Web Programmer', 'Senac · 240 h', '2013'],
+  ['Complete Next.js with React & Node', 'Udemy · 60 h', '2020', 'nextjs'],
+  ['React Developer Nanodegree', 'Udacity', '2018', 'react-nanodegree'],
+  ['Learn Node', 'Wes Bos · 10 h', '2018', 'learn-node'],
+  ['English Language Proficiency', 'TopWay English School · 214 h', '2014 – 2017', 'english'],
+  ['Web Programmer', 'Senac · 240 h', '2013', 'web-programmer'],
 ];
 
 export const languages = [

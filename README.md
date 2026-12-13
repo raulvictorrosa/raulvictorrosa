@@ -104,9 +104,11 @@ Each role links to its details on [my portfolio](https://raulrosa.vercel.app).
 
 ## 🎓 Education
 
-- **Bachelor's degree in Information Systems** - University of the State of Santa Catarina (UDESC) *(2015 - 2022)*
-- **Complete Next.js with React & Node** - Udemy *(2020)*
-- **React Developer Nanodegree** - Udacity *(2018)*
+Each item links to it on [my portfolio](https://raulrosa.vercel.app/education).
+
+- **[Bachelor's degree in Information Systems](https://raulrosa.vercel.app/education#degree)** - University of the State of Santa Catarina (UDESC) *(2015 - 2022)*
+- **[Complete Next.js with React & Node](https://raulrosa.vercel.app/education#nextjs)** - Udemy *(2020)*
+- **[React Developer Nanodegree](https://raulrosa.vercel.app/education#react-nanodegree)** - Udacity *(2018)*
 
 ## 📫 Get in Touch
 

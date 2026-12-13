@@ -9,7 +9,7 @@ export default function EducationPage() {
       <section className="pt-14">
         <h1>Education and languages</h1>
       </section>
-      <div className="mt-10 rounded-2xl bg-muted p-8">
+      <div id="degree" className="mt-10 rounded-2xl bg-muted p-8">
         <h2 className="m-0 text-[1.3rem] wide:m-0">Bachelor’s degree in Information Systems</h2>
         <p>University of the State of Santa Catarina (UDESC), 2015 – 2022</p>
         <p className="mt-3 max-w-[65ch] text-muted-foreground">
@@ -21,8 +21,8 @@ export default function EducationPage() {
       <h2>Courses</h2>
       <table className="w-full border-collapse tabular-nums">
         <tbody>
-          {courses.map(([name, school, year]) => (
-            <tr key={name}>
+          {courses.map(([name, school, year, id]) => (
+            <tr key={id} id={id}>
               <td className={cell}>
                 <b>{name}</b>
                 <div className="text-muted-foreground">{school}</div>

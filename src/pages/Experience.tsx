@@ -1,3 +1,4 @@
+import { useLocation } from '@tanstack/react-router';
 import { cn } from 'cn';
 
 import { Chips, TechFilter } from '@/components/tech';
@@ -5,6 +6,7 @@ import type { Pick } from '@/data/portfolio';
 import { jobs } from '@/data/portfolio';
 
 export default function ExperiencePage({ pick }: { pick?: Pick }) {
+  const hash = useLocation({ select: (location) => location.hash });
   const matches = pick ? jobs.filter((job) => job.tech.includes(pick)).length : 0;
 
   return (
@@ -44,7 +46,7 @@ export default function ExperiencePage({ pick }: { pick?: Pick }) {
                   {job.co} · {job.role}
                 </h2>
                 <p className="mt-2 max-w-[65ch]">{job.plain}</p>
-                <details open={match} className="mt-3">
+                <details open={match || hash === job.id} className="mt-3">
                   <summary className="flex min-h-11 cursor-pointer items-center font-semibold text-primary">
                     Technical details
                   </summary>
