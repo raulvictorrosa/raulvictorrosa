@@ -31,6 +31,7 @@ export default function ExperiencePage({ pick }: { pick?: Pick }) {
               id={job.id}
               className={cn(
                 'grid gap-4 border-t py-8 wide:grid-cols-[200px_1fr] wide:gap-8',
+                hash === job.id && 'linked',
                 match && 'my-3 rounded-2xl border-2 border-primary p-6',
                 pick &&
                   !match &&

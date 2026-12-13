@@ -14,13 +14,7 @@ export default function EducationPage() {
       <section className="pt-14">
         <h1>Education and languages</h1>
       </section>
-      <div
-        id="degree"
-        className={cn(
-          'mt-10 rounded-2xl border-2 border-transparent bg-muted p-8',
-          hash === 'degree' && 'border-primary',
-        )}
-      >
+      <div id="degree" className={cn('mt-10 rounded-2xl bg-muted p-8', hash === 'degree' && 'linked')}>
         <h2 className="m-0 text-[1.3rem] wide:m-0">Bachelor’s degree in Information Systems</h2>
         <p>University of the State of Santa Catarina (UDESC), 2015 – 2022</p>
         <p className="mt-3 max-w-[65ch] text-muted-foreground">
@@ -33,14 +27,7 @@ export default function EducationPage() {
       <table className="w-full border-collapse tabular-nums">
         <tbody>
           {courses.map(({ id, name, school, year }) => (
-            <tr
-              key={id}
-              id={id}
-              className={cn(
-                hash === id &&
-                  'bg-muted outline-2 -outline-offset-2 outline-primary [&>td:first-child]:pl-3 [&>td:last-child]:pr-3',
-              )}
-            >
+            <tr key={id} id={id} className={cn(hash === id && 'linked')}>
               <td className={cell}>
                 <b>{name}</b>
                 <div className="text-muted-foreground">{school}</div>
