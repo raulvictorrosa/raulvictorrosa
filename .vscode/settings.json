@@ -1,9 +1,4 @@
 {
-  "jest.runMode": {
-    "type": "on-demand",
-    // "coverage": true,
-    "showInlineError": true
-  },
   "js/ts.tsdk.path": "node_modules/typescript/lib",
   "editor.defaultFormatter": "biomejs.biome",
   "editor.formatOnSave": true,
