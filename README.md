@@ -104,7 +104,7 @@ Each role links to its details on [my portfolio](https://raulrosa.vercel.app).
 
 ## 🎓 Education
 
-Each item links to it on [my portfolio](https://raulrosa.vercel.app/education).
+Each item links to its entry on [my portfolio](https://raulrosa.vercel.app/education).
 
 - **[Bachelor's degree in Information Systems](https://raulrosa.vercel.app/education#degree)** - University of the State of Santa Catarina (UDESC) *(2015 - 2022)*
 - **[Complete Next.js with React & Node](https://raulrosa.vercel.app/education#nextjs)** - Udemy *(2020)*
