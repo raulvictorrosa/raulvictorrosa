@@ -26,6 +26,6 @@
 
     // Syntax highlight
     "webben.browserslist",
-    "mikestead.dotenv",
+    "mikestead.dotenv"
   ]
 }

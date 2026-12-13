@@ -1,11 +1,12 @@
-import { Mail } from 'lucide-react'
-import { BrandIcon } from '@/components/brand-icons'
-import { Button } from '@/components/ui/button'
+import { Mail } from 'lucide-react';
+
+import { BrandIcon } from '@/components/brand-icons';
+import { Button } from '@/components/ui/button';
 
 const links = [
   { href: 'https://www.linkedin.com/in/raulvictorrosa', label: 'LinkedIn' },
   { href: 'https://github.com/raulvictorrosa', label: 'GitHub' },
-] as const
+] as const;
 
 export function Footer() {
   return (
@@ -30,5 +31,5 @@ export function Footer() {
         </div>
       </div>
     </footer>
-  )
+  );
 }

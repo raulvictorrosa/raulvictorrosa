@@ -1,7 +1,7 @@
-import { courses, languages } from '@/data/portfolio'
+import { courses, languages } from '@/data/portfolio';
 
-const cell = 'border-t py-3.5 pr-3 align-top'
-const lastCell = 'border-t py-3.5 text-right align-top text-muted-foreground'
+const cell = 'border-t py-3.5 pr-3 align-top';
+const lastCell = 'border-t py-3.5 text-right align-top text-muted-foreground';
 
 export default function EducationPage() {
   return (
@@ -13,8 +13,8 @@ export default function EducationPage() {
         <h2 className="m-0 text-[1.3rem] wide:m-0">Bachelor’s degree in Information Systems</h2>
         <p>University of the State of Santa Catarina (UDESC), 2015 – 2022</p>
         <p className="mt-3 max-w-[65ch] text-muted-foreground">
-          Final project: MetaReports, a desktop application built with Python, React and Electron
-          that uses the MetaTrader 5 API to generate detailed reports for investors.
+          Final project: MetaReports, a desktop application built with Python, React and Electron that uses the
+          MetaTrader 5 API to generate detailed reports for investors.
         </p>
       </div>
 
@@ -50,5 +50,5 @@ export default function EducationPage() {
         </tbody>
       </table>
     </>
-  )
+  );
 }

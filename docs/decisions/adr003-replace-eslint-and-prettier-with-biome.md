@@ -38,8 +38,8 @@ projects, and it was one of the main reasons for the change there too.
 * Good, because the linter and formatter can no longer disagree with each other.
 * Bad, because Biome has fewer rules and no plugin ecosystem comparable to ESLint's. A rule that
   only exists as an ESLint plugin would not be available.
-* Bad, because Biome also formats Markdown. Markdown files are excluded in `biome.json` so that
-  it does not rewrite the documentation.
+* Bad, because Biome also formats Markdown. Markdown formatting and linting are disabled in
+  `biome.json` so that it does not rewrite the documentation.
 
 ## More Information
 

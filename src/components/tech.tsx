@@ -1,18 +1,25 @@
-import { useNavigate } from '@tanstack/react-router'
-import { BrandIcon, type BrandName, hasBrandIcon } from '@/components/brand-icons'
-import { Badge } from '@/components/ui/badge'
-import { Button } from '@/components/ui/button'
-import { type Pick, picks } from '@/data/portfolio'
+import { useNavigate } from '@tanstack/react-router';
 
-/** Only technologies from the fixed list are accepted from the URL */
+import type { BrandName } from '@/components/brand-icons';
+import { BrandIcon, hasBrandIcon } from '@/components/brand-icons';
+import { Badge } from '@/components/ui/badge';
+import { Button } from '@/components/ui/button';
+import type { Pick } from '@/data/portfolio';
+import { picks } from '@/data/portfolio';
+
+/**
+ * Validates the `t` search parameter of the Skills and Experience routes.
+ * `t` is the technology chosen in the filter, as in `/skills?t=React`.
+ * A value that is not in `picks` is dropped, so no technology is selected.
+ */
 export function validateTech(search: Record<string, unknown>): { t?: Pick } {
-  return { t: picks.find((p) => p === search.t) }
+  return { t: picks.find((p) => p === search.t) };
 }
 
-export const chipClass = 'rounded-md px-2.5 py-0.5 text-[0.85rem] leading-[1.6] font-normal'
+export const chipClass = 'rounded-md px-2.5 py-0.5 text-[0.85rem] leading-[1.6] font-normal';
 
 export function TechFilter({ pick }: { pick?: Pick }) {
-  const navigate = useNavigate()
+  const navigate = useNavigate();
 
   return (
     <fieldset className="mt-6 flex flex-wrap gap-2">
@@ -38,7 +45,7 @@ export function TechFilter({ pick }: { pick?: Pick }) {
         </Button>
       ))}
     </fieldset>
-  )
+  );
 }
 
 export function Chips({ items, pick }: { items: string[]; pick?: Pick }) {
@@ -52,5 +59,5 @@ export function Chips({ items, pick }: { items: string[]; pick?: Pick }) {
         </li>
       ))}
     </ul>
-  )
+  );
 }

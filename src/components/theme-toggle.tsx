@@ -1,52 +1,53 @@
-import { Monitor, Moon, Sun } from 'lucide-react'
-import { useEffect, useState } from 'react'
-import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group'
+import { Monitor, Moon, Sun } from 'lucide-react';
+import { useEffect, useState } from 'react';
 
-const KEY = 'portfolio-theme'
+import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group';
+
+const KEY = 'portfolio-theme';
 
 const options = [
   { value: 'light', label: 'Light theme', Icon: Sun },
   { value: 'dark', label: 'Dark theme', Icon: Moon },
   { value: 'system', label: 'Same as system', Icon: Monitor },
-] as const
+] as const;
 
-type Mode = (typeof options)[number]['value']
+type Mode = (typeof options)[number]['value'];
 
 function savedMode(): Mode {
   try {
-    const saved = localStorage.getItem(KEY)
-    if (saved === 'light' || saved === 'dark') return saved
+    const saved = localStorage.getItem(KEY);
+    if (saved === 'light' || saved === 'dark') return saved;
   } catch {
     // Storage blocked: follow the system
   }
-  return 'system'
+  return 'system';
 }
 
 export function ThemeToggle() {
-  const [mode, setMode] = useState(savedMode)
+  const [mode, setMode] = useState(savedMode);
 
   useEffect(() => {
-    const media = window.matchMedia('(prefers-color-scheme: dark)')
+    const media = window.matchMedia('(prefers-color-scheme: dark)');
     const apply = () => {
-      const system = media.matches ? 'dark' : 'light'
-      const theme = mode === 'system' ? system : mode
-      document.documentElement.dataset.theme = theme
+      const system = media.matches ? 'dark' : 'light';
+      const theme = mode === 'system' ? system : mode;
+      document.documentElement.dataset.theme = theme;
       // The favicon follows the site theme, which the browser cannot see by itself
       document
         .querySelector<HTMLLinkElement>('link[rel="icon"][type="image/svg+xml"]')
-        ?.setAttribute('href', `/favicon-${theme}.svg`)
-    }
+        ?.setAttribute('href', `/favicon-${theme}.svg`);
+    };
 
-    apply()
+    apply();
     try {
-      localStorage.setItem(KEY, mode)
+      localStorage.setItem(KEY, mode);
     } catch {
       // Storage blocked: the theme still applies to this visit
     }
 
-    media.addEventListener('change', apply)
-    return () => media.removeEventListener('change', apply)
-  }, [mode])
+    media.addEventListener('change', apply);
+    return () => media.removeEventListener('change', apply);
+  }, [mode]);
 
   return (
     <ToggleGroup
@@ -70,5 +71,5 @@ export function ThemeToggle() {
         </ToggleGroupItem>
       ))}
     </ToggleGroup>
-  )
+  );
 }

@@ -1,7 +1,9 @@
-import { Link } from '@tanstack/react-router'
-import { Chips, chipClass, TechFilter } from '@/components/tech'
-import { Badge } from '@/components/ui/badge'
-import { areas, jobs, type Pick } from '@/data/portfolio'
+import { Link } from '@tanstack/react-router';
+
+import { Chips, chipClass, TechFilter } from '@/components/tech';
+import { Badge } from '@/components/ui/badge';
+import type { Pick } from '@/data/portfolio';
+import { areas, jobs } from '@/data/portfolio';
 
 export default function SkillsPage({ pick }: { pick?: Pick }) {
   return (
@@ -39,10 +41,7 @@ export default function SkillsPage({ pick }: { pick?: Pick }) {
 
       <div className="mt-12">
         {areas.map(([title, text, proof, tools]) => (
-          <div
-            className="grid gap-4 border-t py-8 wide:grid-cols-[340px_1fr] wide:gap-10"
-            key={title}
-          >
+          <div className="grid gap-4 border-t py-8 wide:grid-cols-[340px_1fr] wide:gap-10" key={title}>
             <h2 className="m-0 text-[1.3rem] wide:m-0">{title}</h2>
             <div>
               <p className="max-w-[62ch]">{text}</p>
@@ -53,5 +52,5 @@ export default function SkillsPage({ pick }: { pick?: Pick }) {
         ))}
       </div>
     </>
-  )
+  );
 }

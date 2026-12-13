@@ -1,9 +1,11 @@
-import { cn } from 'cn'
-import { Chips, TechFilter } from '@/components/tech'
-import { jobs, type Pick } from '@/data/portfolio'
+import { cn } from 'cn';
+
+import { Chips, TechFilter } from '@/components/tech';
+import type { Pick } from '@/data/portfolio';
+import { jobs } from '@/data/portfolio';
 
 export default function ExperiencePage({ pick }: { pick?: Pick }) {
-  const matches = pick ? jobs.filter((job) => job.tech.includes(pick)).length : 0
+  const matches = pick ? jobs.filter((job) => job.tech.includes(pick)).length : 0;
 
   return (
     <>
@@ -20,7 +22,7 @@ export default function ExperiencePage({ pick }: { pick?: Pick }) {
 
       <div className="mt-10">
         {jobs.map((job) => {
-          const match = Boolean(pick && job.tech.includes(pick))
+          const match = Boolean(pick && job.tech.includes(pick));
           return (
             <article
               key={job.id}
@@ -55,9 +57,9 @@ export default function ExperiencePage({ pick }: { pick?: Pick }) {
                 </details>
               </div>
             </article>
-          )
+          );
         })}
       </div>
     </>
-  )
+  );
 }

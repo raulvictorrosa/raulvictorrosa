@@ -64,23 +64,13 @@ export const jobs = [
     when: 'Jan 2022 – Mar 2023',
     where: 'Lisbon, remote',
     weight: 15,
-    plain:
-      'A digital advice service for small businesses, with over five million users across Europe and Africa.',
+    plain: 'A digital advice service for small businesses, with over five million users across Europe and Africa.',
     more: [
       'Built React and TypeScript components with Gatsby, Contentful and GraphQL.',
       'Turned Figma designs into responsive components and wrote unit and component tests.',
       'Took part in technical interviews and guided colleagues on technology choices.',
     ],
-    tech: [
-      'React',
-      'TypeScript',
-      'GraphQL',
-      'Gatsby',
-      'styled-components',
-      'Jest',
-      'Testing Library',
-      'Figma',
-    ],
+    tech: ['React', 'TypeScript', 'GraphQL', 'Gatsby', 'styled-components', 'Jest', 'Testing Library', 'Figma'],
   },
   {
     id: 'fot',
@@ -144,23 +134,14 @@ export const jobs = [
     ],
     tech: ['WordPress', 'PHP', 'JavaScript', 'HTML', 'CSS'],
   },
-]
+];
 
 export const areas: [title: string, text: string, proof: string, tools: string[]][] = [
   [
     'I build web apps people use every day',
     'Screens that load, respond and work on any device, for customers and for internal teams.',
     'Dealer promotions and consumer portals at Bosch; Vodafone V-Hub.',
-    [
-      'React',
-      'TypeScript',
-      'JavaScript',
-      'Next.js',
-      'React Router',
-      'React Query',
-      'Redux Toolkit',
-      'GraphQL',
-    ],
+    ['React', 'TypeScript', 'JavaScript', 'Next.js', 'React Router', 'React Query', 'Redux Toolkit', 'GraphQL'],
   ],
   [
     'I keep products easy to change',
@@ -172,15 +153,7 @@ export const areas: [title: string, text: string, proof: string, tools: string[]
     'I make interfaces consistent and accessible',
     'Shared building blocks so pages look alike, and screens that work with keyboard and assistive technology.',
     'Local design system and accessibility improvements in the DIY portals.',
-    [
-      'Storybook',
-      'Design systems',
-      'Accessibility',
-      'Tailwind CSS',
-      'styled-components',
-      'Chakra UI',
-      'Figma',
-    ],
+    ['Storybook', 'Design systems', 'Accessibility', 'Tailwind CSS', 'styled-components', 'Chakra UI', 'Figma'],
   ],
   [
     'I use AI tools with guardrails',
@@ -188,7 +161,7 @@ export const areas: [title: string, text: string, proof: string, tools: string[]
     'Architecture Decision Records in the repositories give people and agents the context behind decisions.',
     ['Claude Code', 'GitHub Copilot'],
   ],
-]
+];
 
 export const picks = [
   'React',
@@ -199,9 +172,9 @@ export const picks = [
   'Storybook',
   'Node.js',
   'WordPress',
-] as const
+] as const;
 
-export type Pick = (typeof picks)[number]
+export type Pick = (typeof picks)[number];
 
 export const courses = [
   ['Complete Next.js with React & Node', 'Udemy · 60 h', '2020'],
@@ -209,9 +182,9 @@ export const courses = [
   ['Learn Node', 'Wes Bos · 10 h', '2018'],
   ['English Language Proficiency', 'TopWay English School · 214 h', '2014 – 2017'],
   ['Web Programmer', 'Senac · 240 h', '2013'],
-]
+];
 
 export const languages = [
   ['Portuguese', 'Native'],
   ['English', 'Full professional'],
-]
+];

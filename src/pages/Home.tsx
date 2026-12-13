@@ -1,7 +1,8 @@
-import { Link } from '@tanstack/react-router'
-import { cn } from 'cn'
-import { Button } from '@/components/ui/button'
-import { areas, jobs } from '@/data/portfolio'
+import { Link } from '@tanstack/react-router';
+import { cn } from 'cn';
+
+import { Button } from '@/components/ui/button';
+import { areas, jobs } from '@/data/portfolio';
 
 export default function HomePage() {
   return (
@@ -10,8 +11,8 @@ export default function HomePage() {
         <div>
           <h1>Senior Frontend Engineer in Lisbon</h1>
           <p className="mt-5 max-w-[56ch] text-[1.3rem]">
-            I’m Raul. I build web applications with React and TypeScript that stay easy to change:
-            clear structure, solid tests and accessible screens.
+            I’m Raul. I build web applications with React and TypeScript that stay easy to change: clear structure,
+            solid tests and accessible screens.
           </p>
           <div className="mt-7 flex flex-wrap gap-3">
             <Button asChild>
@@ -60,10 +61,7 @@ export default function HomePage() {
 
       <h2>What I can do for your team</h2>
       {areas.slice(0, 3).map(([title, text, proof]) => (
-        <div
-          className="grid gap-4 border-t py-8 wide:grid-cols-[340px_1fr] wide:gap-10"
-          key={title}
-        >
+        <div className="grid gap-4 border-t py-8 wide:grid-cols-[340px_1fr] wide:gap-10" key={title}>
           <h3>{title}</h3>
           <div>
             <p className="max-w-[62ch]">{text}</p>
@@ -75,5 +73,5 @@ export default function HomePage() {
         <Link to="/skills">See all skills and the tools behind them</Link>
       </p>
     </>
-  )
+  );
 }

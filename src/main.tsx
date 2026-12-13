@@ -1,8 +1,9 @@
-import { createRouter, RouterProvider } from '@tanstack/react-router'
-import { StrictMode } from 'react'
-import ReactDOM from 'react-dom/client'
-import { routeTree } from './routeTree.gen'
-import './index.css'
+import { createRouter, RouterProvider } from '@tanstack/react-router';
+import { StrictMode } from 'react';
+import ReactDOM from 'react-dom/client';
+
+import { routeTree } from './routeTree.gen';
+import './index.css';
 
 const router = createRouter({
   routeTree,
@@ -12,22 +13,22 @@ const router = createRouter({
   defaultViewTransition: {
     types: ({ pathChanged }) => (pathChanged ? ['page'] : false),
   },
-})
+});
 
 declare module '@tanstack/react-router' {
   interface Register {
-    router: typeof router
+    router: typeof router;
   }
 }
 
-const rootElement = document.getElementById('root')
+const rootElement = document.getElementById('root');
 
 if (!rootElement) {
-  throw new Error('Root element not found')
+  throw new Error('Root element not found');
 }
 
 ReactDOM.createRoot(rootElement).render(
   <StrictMode>
     <RouterProvider router={router} />
   </StrictMode>,
-)
+);

@@ -1,12 +1,13 @@
-import { Link } from '@tanstack/react-router'
-import { ThemeToggle } from '@/components/theme-toggle'
+import { Link } from '@tanstack/react-router';
+
+import { ThemeToggle } from '@/components/theme-toggle';
 
 const items = [
   { to: '/', label: 'Home' },
   { to: '/skills', label: 'Skills' },
   { to: '/experience', label: 'Experience' },
   { to: '/education', label: 'Education' },
-] as const
+] as const;
 
 export function Navigation() {
   return (
@@ -31,5 +32,5 @@ export function Navigation() {
         <ThemeToggle />
       </div>
     </header>
-  )
+  );
 }
