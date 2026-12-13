@@ -12,10 +12,6 @@
     "editorconfig.editorconfig",
     "yoavbls.pretty-ts-errors",
     "sonarsource.sonarlint-vscode",
-    "styled-components.vscode-styled-components",
-
-    // Testing
-    "orta.vscode-jest",
 
     // Showing todo comments
     "exodiusstudios.comment-anchors",
