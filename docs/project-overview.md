@@ -25,7 +25,11 @@ A responsive portfolio website built with React, Vite and TanStack Router.
 
 ### Prerequisites
 
-- [Bun](https://bun.sh/) installed on your machine
+- [mise](https://mise.jdx.dev/), which installs the Node.js and [Bun](https://bun.sh/) versions pinned in `.mise.toml`:
+
+```bash
+mise install
+```
 
 ### Installation
 

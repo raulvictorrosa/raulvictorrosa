@@ -1,0 +1,57 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended", ":semanticCommitTypeAll(chore)"],
+  "labels": ["dependencies"],
+  "timezone": "Europe/Lisbon",
+  "schedule": ["before 9am on monday"],
+  "minimumReleaseAge": "3 days",
+  "lockFileMaintenance": { "enabled": true, "schedule": ["before 9am on the first day of the month"] },
+  "platformAutomerge": true,
+  "automergeStrategy": "squash",
+  "packageRules": [
+    {
+      "description": "Group React ecosystem updates",
+      "groupName": "react",
+      "matchPackageNames": ["react", "react-dom", "@types/react", "@types/react-dom"],
+      "matchUpdateTypes": ["minor", "patch"]
+    },
+    {
+      "description": "Group Vite and build tooling updates",
+      "groupName": "vite-build",
+      "matchPackageNames": ["vite", "@vitejs/plugin-react"],
+      "matchUpdateTypes": ["minor", "patch"]
+    },
+    {
+      "description": "Group TanStack Router updates",
+      "groupName": "tanstack-router",
+      "matchPackageNames": ["@tanstack/react-router*", "@tanstack/router*"],
+      "matchUpdateTypes": ["minor", "patch"]
+    },
+    {
+      "description": "Keep the biome.json $schema in sync with the @biomejs/biome version",
+      "matchPackageNames": ["@biomejs/biome"],
+      "bumpVersions": [
+        {
+          "filePatterns": ["biome.json"],
+          "matchStrings": ["\"\\$schema\":\\s*\"https://biomejs\\.dev/schemas/(?<version>[^/]+)/schema\\.json\""],
+          "bumpType": "sync"
+        }
+      ]
+    },
+    {
+      "description": "Automerge patch updates, except the React, Vite and TanStack packages",
+      "matchDatasources": ["npm"],
+      "matchUpdateTypes": ["patch"],
+      "matchPackageNames": [
+        "!react",
+        "!react-dom",
+        "!@types/react",
+        "!@types/react-dom",
+        "!vite",
+        "!@vitejs/plugin-react",
+        "!@tanstack/**"
+      ],
+      "automerge": true
+    }
+  ]
+}
