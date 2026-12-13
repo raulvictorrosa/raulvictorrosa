@@ -10,6 +10,7 @@ A responsive portfolio website built with React, Vite and TanStack Router.
 - **Styling**: Tailwind CSS v4
 - **UI Components**: shadcn/ui (Radix)
 - **Icons**: Lucide
+- **Analytics**: Vercel Web Analytics
 - **Code Quality**: Biome (linting & formatting)
 - **Package Manager**: Bun
 
