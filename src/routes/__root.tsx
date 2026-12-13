@@ -1,5 +1,6 @@
 import { createRootRoute, Outlet } from '@tanstack/react-router';
 import { TanStackRouterDevtools } from '@tanstack/react-router-devtools';
+import { Analytics } from '@vercel/analytics/react';
 
 import { Footer } from '@/components/footer';
 import { Navigation } from '@/components/navigation';
@@ -16,6 +17,7 @@ function RootLayout() {
         <Outlet />
       </main>
       <Footer />
+      <Analytics />
       {import.meta.env.DEV && <TanStackRouterDevtools />}
     </>
   );
