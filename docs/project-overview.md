@@ -25,7 +25,11 @@ A responsive portfolio website built with React, Vite and TanStack Router.
 
 ### Prerequisites
 
-- [Bun](https://bun.sh/) installed on your machine
+- [mise](https://mise.jdx.dev/), which installs the Node.js and [Bun](https://bun.sh/) versions pinned in `.mise.toml`:
+
+```bash
+mise install
+```
 
 ### Installation
 
@@ -86,7 +90,8 @@ src/
 
 1. Push your code to GitHub
 2. Import project to [Vercel](https://vercel.com)
-3. Vercel detects Vite; `vercel.json` rewrites every route to `index.html`
+3. Vercel detects Vite; `vercel.json` rewrites every route to `index.html` and runs both linters before the build,
+   so a lint error fails the deployment
 
 ### Netlify
 
