@@ -1,5 +1,5 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "bun run lint && bun run lint:docs && bun run build",
+  "buildCommand": "bun run lint && bun run lint:docs && bun run lint:fsd && bun run build",
   "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
 }
