@@ -90,7 +90,8 @@ src/
 
 1. Push your code to GitHub
 2. Import project to [Vercel](https://vercel.com)
-3. Vercel detects Vite; `vercel.json` rewrites every route to `index.html`
+3. Vercel detects Vite; `vercel.json` rewrites every route to `index.html` and runs both linters before the build,
+   so a lint error fails the deployment
 
 ### Netlify
 
