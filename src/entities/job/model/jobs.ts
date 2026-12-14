@@ -1,3 +1,7 @@
+/**
+ * Work history, newest first.
+ * The home page shows the first year found in `when` as the start year of the role.
+ */
 export const jobs = [
   {
     id: 'diy',
