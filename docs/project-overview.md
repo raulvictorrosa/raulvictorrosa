@@ -11,6 +11,7 @@ A responsive portfolio website built with React, Vite and TanStack Router.
 - **UI Components**: shadcn/ui (Radix)
 - **Icons**: Lucide
 - **Analytics**: Vercel Web Analytics
+- **Architecture**: Feature-Sliced Design, checked by Steiger
 - **Code Quality**: Biome (linting & formatting)
 - **Package Manager**: Bun
 
@@ -63,25 +64,29 @@ bun dev
 - `bun lint` - Run Biome linter
 - `bun lint:fix` - Fix linting issues
 - `bun lint:docs` - Lint the Markdown files
+- `bun lint:fsd` - Check the Feature-Sliced Design rules with Steiger
 - `bun format` - Format code with Biome
 
 ## 📁 Project Structure
 
+The code follows [Feature-Sliced Design](https://feature-sliced.design/): a module only imports from the layers
+below it. The reasons are in [ADR005](decisions/adr005-organise-the-source-with-feature-sliced-design.md).
+
 ```text
 src/
-├── components/        # Navigation, footer, theme toggle, technology filter
-│   └── ui/            # shadcn/ui components
-├── data/portfolio.ts  # Site content
-├── pages/             # Page components
-├── routes/            # TanStack Router routes
-├── index.css          # Global styles and theme tokens
-└── main.tsx           # App entry point
+├── app/           # Entry point, routes and global styles
+├── pages/         # One slice per page
+├── widgets/       # Navigation (with the theme toggle) and footer
+├── features/      # Technology filter
+├── entities/      # Jobs and skill areas
+└── shared/ui/     # shadcn/ui components and brand icons
 ```
 
 ## 🎨 Customization
 
-- Content: `src/data/portfolio.ts` (headline and intro live in `src/pages/Home.tsx`)
-- Theme colours: the custom properties at the top of `src/index.css`
+- Content: `src/entities/job`, `src/entities/skill-area`, `src/pages/education/model` and
+  `src/features/tech-filter/model` (headline and intro live in `src/pages/home/ui/home-page.tsx`)
+- Theme colours: the custom properties at the top of `src/app/styles/index.css`
 - Résumé: `public/raul-rosa-resume.pdf`
 
 ## 🚀 Deployment
@@ -90,7 +95,7 @@ src/
 
 1. Push your code to GitHub
 2. Import project to [Vercel](https://vercel.com)
-3. Vercel detects Vite; `vercel.json` rewrites every route to `index.html` and runs both linters before the build,
+3. Vercel detects Vite; `vercel.json` rewrites every route to `index.html` and runs the linters before the build,
    so a lint error fails the deployment
 
 ### Netlify

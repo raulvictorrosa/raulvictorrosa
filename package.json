@@ -11,6 +11,7 @@
     "lint": "biome check .",
     "lint:fix": "biome check --write .",
     "lint:docs": "markdownlint-cli2",
+    "lint:fsd": "steiger src",
     "format": "biome format --write ."
   },
   "dependencies": {
@@ -28,6 +29,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.10",
+    "@feature-sliced/steiger-plugin": "0.8.2",
     "@tanstack/react-router-devtools": "1.167.5",
     "@tanstack/router-plugin": "1.170.1",
     "@types/node": "25.9.13",
@@ -35,6 +37,7 @@
     "@types/react-dom": "19.3.0",
     "@vitejs/plugin-react": "5.2.0",
     "markdownlint-cli2": "0.24.2",
+    "steiger": "0.10.0",
     "typescript": "5.9.3",
     "vite": "7.3.8"
   }
