@@ -87,6 +87,11 @@
     border-color: var(--border);
   }
 
+  /* Room above a hash target, so its outline is not cut at the top. */
+  html {
+    scroll-padding-top: 1.5rem;
+  }
+
   body {
     display: flex;
     min-height: 100vh;
