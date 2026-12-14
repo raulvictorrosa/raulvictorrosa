@@ -6,15 +6,12 @@
     "useIgnoreFile": true
   },
   "files": {
-    "includes": [
-      "**",
-      "!**/routeTree.gen.ts",
-      "!**/*.css",
-      "!**/previews",
-      "!**/.claude",
-      "!**/.impeccable",
-      "!vercel.json"
-    ]
+    "includes": ["**", "!**/routeTree.gen.ts", "!**/previews", "!**/.claude", "!**/.impeccable", "!vercel.json"]
+  },
+  "css": {
+    "parser": {
+      "tailwindDirectives": true
+    }
   },
   "formatter": {
     "indentStyle": "space",

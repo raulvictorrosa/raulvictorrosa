@@ -1,6 +1,6 @@
-@import 'tailwindcss';
+@import "tailwindcss";
 
-@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
 
 :root {
   --background: #fff;
@@ -20,7 +20,7 @@
   color-scheme: light;
 }
 
-:root[data-theme='dark'] {
+:root[data-theme="dark"] {
   --background: #0a0f24;
   --foreground: #eef0fa;
   --muted: #131a38;
@@ -54,8 +54,8 @@
 }
 
 @theme {
-  --font-sans: 'Atkinson Hyperlegible Next', system-ui, sans-serif;
-  --font-display: 'Bricolage Grotesque', 'Atkinson Hyperlegible Next', sans-serif;
+  --font-sans: "Atkinson Hyperlegible Next", system-ui, sans-serif;
+  --font-display: "Bricolage Grotesque", "Atkinson Hyperlegible Next", sans-serif;
   /* 761px: two-column layouts; 901px: horizontal career bar */
   --breakpoint-wide: 47.5625rem;
   --breakpoint-xwide: 56.3125rem;

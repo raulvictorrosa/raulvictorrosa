@@ -13,19 +13,22 @@
       "description": "Group React ecosystem updates",
       "groupName": "react",
       "matchPackageNames": ["react", "react-dom", "@types/react", "@types/react-dom"],
-      "matchUpdateTypes": ["minor", "patch"]
+      "matchUpdateTypes": ["minor", "patch"],
+      "automerge": false
     },
     {
       "description": "Group Vite and build tooling updates",
       "groupName": "vite-build",
       "matchPackageNames": ["vite", "@vitejs/plugin-react"],
-      "matchUpdateTypes": ["minor", "patch"]
+      "matchUpdateTypes": ["minor", "patch"],
+      "automerge": false
     },
     {
       "description": "Group TanStack Router updates",
       "groupName": "tanstack-router",
       "matchPackageNames": ["@tanstack/react-router*", "@tanstack/router*"],
-      "matchUpdateTypes": ["minor", "patch"]
+      "matchUpdateTypes": ["minor", "patch"],
+      "automerge": false
     },
     {
       "description": "Keep the biome.json $schema in sync with the @biomejs/biome version",
