@@ -54,6 +54,7 @@ export function Chips({ items, pick }: { items: string[]; pick?: Pick }) {
       {items.map((item) => (
         <li key={item} className="flex">
           <Badge variant={item === pick ? 'default' : 'secondary'} className={chipClass}>
+            {hasBrandIcon(item) && <BrandIcon name={item} />}
             {item}
           </Badge>
         </li>
