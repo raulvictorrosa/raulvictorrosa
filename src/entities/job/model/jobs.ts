@@ -1,16 +1,13 @@
-/**
- * Work history, newest first.
- * The home page shows the first year found in `when` as the start year of the role.
- */
-export const jobs = [
+import { countMonths, formatPeriod } from './period';
+
+const history = [
   {
     id: 'diy',
     short: 'Bosch · DIY',
     co: 'Bosch',
     role: 'Frontend Engineer, DIY',
-    when: 'Mar 2025 – Present',
+    start: '2025-03',
     where: 'Lisbon, remote',
-    weight: 21,
     plain: 'Customer web portals for Bosch and Dremel: MyBosch and MyDremel.',
     more: [
       'Introduced a generated REST client (Orval + React Query) and kept the toolchain up to date through major upgrades.',
@@ -37,9 +34,9 @@ export const jobs = [
     short: 'Bosch · PRO360',
     co: 'Bosch',
     role: 'Frontend Engineer, PRO360',
-    when: 'Apr 2023 – Feb 2025',
+    start: '2023-04',
+    end: '2025-02',
     where: 'Lisbon, remote',
-    weight: 23,
     plain: 'A promotions platform for dealers in several countries, plus its back-office app.',
     more: [
       'Led the migration from Create React App to React Router + Vite, after trying Next.js against the app’s routing needs.',
@@ -65,9 +62,9 @@ export const jobs = [
     short: 'Capgemini',
     co: 'Capgemini',
     role: 'Advanced Technician, React Developer, Vodafone V-Hub',
-    when: 'Jan 2022 – Mar 2023',
+    start: '2022-01',
+    end: '2023-03',
     where: 'Lisbon, remote',
-    weight: 15,
     plain: 'A digital advice service for small businesses, with over five million users across Europe and Africa.',
     more: [
       "Built React and TypeScript components for Vodafone's V-Hub sites, using Gatsby, Contentful, GraphQL and styled-components.",
@@ -82,9 +79,9 @@ export const jobs = [
     short: 'Foton',
     co: 'Foton',
     role: 'React Developer',
-    when: 'Jun – Dec 2021',
+    start: '2021-06',
+    end: '2021-12',
     where: 'Brazil, remote',
-    weight: 11,
     plain: 'Web and mobile products for clients, from asset management to Web3.',
     more: [
       'Built and improved web and mobile screens and reusable components for an asset management and insurance app, connected web screens to its API and helped migrate web routing to React Router.',
@@ -111,9 +108,9 @@ export const jobs = [
     short: 'Buddemeyer',
     co: 'Buddemeyer',
     role: 'Full-stack Developer',
-    when: 'Dec 2017 – May 2021',
+    start: '2017-12',
+    end: '2021-05',
     where: 'São Bento do Sul, Brazil',
-    weight: 41,
     plain: 'Internal systems for the company’s stores and back office.',
     more: [
       "Built a pre-sale web app (Next.js, Node.js and SQL) used in the stores: staff scanned product barcodes to create pre-sales that were stored directly in the ERP's database (TOTVS Protheus), so no import step was needed.",
@@ -141,9 +138,9 @@ export const jobs = [
     short: 'Mutech',
     co: 'Mutech',
     role: 'Web Developer',
-    when: 'Mar 2017 – Mar 2018',
+    start: '2017-03',
+    end: '2018-03',
     where: 'São Bento do Sul, Brazil',
-    weight: 13,
     plain: 'Websites that clients could update by themselves.',
     more: [
       'Developed more than 7 custom WordPress themes from design files (PSD), using PHP, Sass and Grunt, for clients in different industries, such as a supermarket, a dental clinic and a labor union.',
@@ -157,9 +154,9 @@ export const jobs = [
     short: 'Xthor',
     co: 'Xthor',
     role: 'Web Developer',
-    when: 'May 2015 – Apr 2016',
+    start: '2015-05',
+    end: '2016-04',
     where: 'Rio Negrinho, Brazil',
-    weight: 12,
     plain: 'Websites and online marketing material for small businesses.',
     more: [
       'Built and maintained institutional websites, landing pages and product catalogs with WordPress for dozens of small businesses, such as furniture makers, real estate agencies and retailers.',
@@ -169,3 +166,13 @@ export const jobs = [
     tech: ['WordPress', 'PHP', 'JavaScript', 'HTML', 'CSS'],
   },
 ];
+
+/**
+ * Work history, newest first.
+ * `when` and `months` come from `start` and `end`; a role without `end` grows with the current month.
+ */
+export const jobs = history.map((job) => ({
+  ...job,
+  when: formatPeriod(job),
+  months: countMonths(job),
+}));
