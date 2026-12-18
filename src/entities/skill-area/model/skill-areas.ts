@@ -1,3 +1,4 @@
+/** Skill areas. The order matters: the home page shows only the first three. */
 export const areas = [
   {
     title: 'I build web apps people use every day',

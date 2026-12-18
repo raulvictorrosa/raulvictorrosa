@@ -6,6 +6,7 @@ import type { Pick } from '@/features/tech-filter';
 import { Chips, chipClass, TechFilter } from '@/features/tech-filter';
 import { Badge } from '@/shared/ui';
 
+/** Skill areas and their tools. With `pick`, it also lists links to the roles that used it. */
 export function SkillsPage({ pick }: { pick?: Pick }) {
   return (
     <>

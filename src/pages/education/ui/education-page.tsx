@@ -6,6 +6,7 @@ import { courses, languages } from '../model/education';
 const cell = 'border-t py-3.5 pr-3 align-top';
 const lastCell = 'border-t py-3.5 text-right align-top text-muted-foreground';
 
+/** Degree, courses and languages. A URL hash with a course id, or `degree`, outlines that entry. */
 export function EducationPage() {
   const hash = useLocation({ select: (location) => location.hash });
 

@@ -5,6 +5,10 @@ import { jobs } from '@/entities/job';
 import type { Pick } from '@/features/tech-filter';
 import { Chips, TechFilter } from '@/features/tech-filter';
 
+/**
+ * All roles. With `pick`, roles that used it are outlined with their details open and the others are dimmed.
+ * A role id in the URL hash opens and outlines that role.
+ */
 export function ExperiencePage({ pick }: { pick?: Pick }) {
   const hash = useLocation({ select: (location) => location.hash });
   const matches = pick ? jobs.filter((job) => job.tech.includes(pick)).length : 0;

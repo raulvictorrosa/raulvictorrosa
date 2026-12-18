@@ -13,6 +13,11 @@ const options = [
 
 type Mode = (typeof options)[number]['value'];
 
+/**
+ * Reads the theme chosen on an earlier visit.
+ *
+ * @returns `light` or `dark` when one was saved; `system` otherwise, also when storage is blocked.
+ */
 function savedMode(): Mode {
   try {
     const saved = localStorage.getItem(KEY);
@@ -23,6 +28,10 @@ function savedMode(): Mode {
   return 'system';
 }
 
+/**
+ * Light, dark or system theme buttons.
+ * The choice is saved, sets `data-theme` on the root element and picks the matching favicon.
+ */
 export function ThemeToggle() {
   const [mode, setMode] = useState(savedMode);
 

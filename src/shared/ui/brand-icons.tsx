@@ -84,10 +84,17 @@ const paths = {
 
 export type BrandName = keyof typeof paths;
 
+/**
+ * Tells whether there is a brand icon for a name.
+ *
+ * @param name - Technology or site name, such as `React` or `GitHub`.
+ * @returns `true` if `BrandIcon` can draw it, which narrows `name` to `BrandName`.
+ */
 export function hasBrandIcon(name: string): name is BrandName {
   return name in paths;
 }
 
+/** Brand logo in the current text colour. Screen readers skip it, so put a text label next to it. */
 export function BrandIcon({ name, className }: { name: BrandName; className?: string }) {
   return (
     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" className={className}>
