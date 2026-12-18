@@ -2,7 +2,8 @@ import { describe, expect, test } from 'bun:test';
 import { readFileSync } from 'node:fs';
 
 import { createMemoryHistory, createRouter, RouterProvider } from '@tanstack/react-router';
-import { fireEvent, render, screen, waitFor, within } from '@testing-library/react';
+import { render, screen, waitFor, within } from '@testing-library/react';
+import userEvent from '@testing-library/user-event';
 
 import { jobs } from '@/entities/job';
 import { routeTree } from './routeTree.gen';
@@ -19,14 +20,15 @@ const withNext = jobs.filter((job) => job.tech.includes('Next.js'));
 
 describe('technology filter', () => {
   test('puts the choice in the URL and removes it when pressed again', async () => {
+    const user = userEvent.setup();
     const { router } = await renderAt('/skills');
     const button = screen.getByRole('button', { name: 'React' });
 
-    fireEvent.click(button);
+    await user.click(button);
     await waitFor(() => expect(router.state.location.search).toEqual({ t: 'React' }));
     expect(button.getAttribute('aria-pressed')).toBe('true');
 
-    fireEvent.click(button);
+    await user.click(button);
     await waitFor(() => expect(router.state.location.search).toEqual({}));
     expect(button.getAttribute('aria-pressed')).toBe('false');
   });

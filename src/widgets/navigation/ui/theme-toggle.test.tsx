@@ -1,17 +1,18 @@
 import { describe, expect, spyOn, test } from 'bun:test';
 
-import { fireEvent, render, screen } from '@testing-library/react';
+import { render, screen } from '@testing-library/react';
+import userEvent from '@testing-library/user-event';
 
 import { ThemeToggle } from './theme-toggle';
 
 const theme = () => document.documentElement.dataset.theme;
-const press = (name: string) => fireEvent.click(screen.getByRole('radio', { name }));
+const press = (name: string) => userEvent.click(screen.getByRole('radio', { name }));
 
 describe('ThemeToggle', () => {
-  test('applies the choice and saves it', () => {
+  test('applies the choice and saves it', async () => {
     render(<ThemeToggle />);
 
-    press('Dark theme');
+    await press('Dark theme');
 
     expect(theme()).toBe('dark');
     expect(localStorage.getItem('portfolio-theme')).toBe('dark');
@@ -25,16 +26,16 @@ describe('ThemeToggle', () => {
     expect(theme()).toBe('dark');
   });
 
-  test('keeps the choice when the active button is pressed again', () => {
+  test('keeps the choice when the active button is pressed again', async () => {
     render(<ThemeToggle />);
 
-    press('Dark theme');
-    press('Dark theme');
+    await press('Dark theme');
+    await press('Dark theme');
 
     expect(theme()).toBe('dark');
   });
 
-  test('still works when storage is blocked', () => {
+  test('still works when storage is blocked', async () => {
     const blocked = () => {
       throw new Error('blocked');
     };
@@ -43,7 +44,7 @@ describe('ThemeToggle', () => {
 
     try {
       render(<ThemeToggle />);
-      press('Dark theme');
+      await press('Dark theme');
 
       expect(theme()).toBe('dark');
     } finally {
