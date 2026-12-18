@@ -1,10 +1,7 @@
-@import "tailwindcss";
-
-/* Tailwind reads every file looking for class names: skip tests and workflows, or their words become CSS.
-   These paths are relative to this file; the `@` alias does not work here. */
+/* Tailwind reads every file looking for class names: scan only src/, without the tests, or their words become CSS.
+   Paths are relative to this file; the `@` alias does not work here. */
+@import "tailwindcss" source("../..");
 @source not "../../**/*.test.{ts,tsx}";
-@source not "../../../test";
-@source not "../../../.github";
 
 @custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
 
