@@ -1,14 +1,19 @@
-const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+// en-US on purpose: en-GB shortens September to four letters.
+const monthName = new Intl.DateTimeFormat('en-US', { month: 'short' });
 
 /** Months are written as `YYYY-MM`. A period without `end` is still running. */
 export type Period = { start: string; end?: string };
 
+/**
+ * @param value - Month written as `YYYY-MM`.
+ * @returns Year and month as numbers, January being 1.
+ */
 const parse = (value: string) => {
   const [year, month] = value.split('-').map(Number);
   return { year, month };
 };
 
-const label = (month: number) => MONTHS[month - 1];
+const label = (month: number) => monthName.format(new Date(2000, month - 1));
 
 /**
  * @param period - Start and, when finished, end month.
