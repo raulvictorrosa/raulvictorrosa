@@ -49,7 +49,7 @@ export function HomePage() {
             to="/experience"
             hash={job.id}
             className={cn(
-              'rounded-lg border border-input bg-muted px-2.5 py-3.5 text-[0.85rem] leading-[1.35] text-foreground no-underline hover:border-primary hover:bg-primary hover:text-primary-foreground xwide:basis-0',
+              'min-w-max rounded-lg border border-input bg-muted px-2.5 py-3.5 text-[0.85rem] leading-[1.35] text-foreground no-underline hover:border-primary hover:bg-primary hover:text-primary-foreground xwide:basis-0',
               job.id === 'diy' && 'border-primary bg-primary text-primary-foreground',
             )}
             style={{ flexGrow: job.months }}
