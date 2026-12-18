@@ -15,7 +15,7 @@ I'm a **Senior Frontend Engineer** with over **10 years of experience** in web d
 - 🌱 Always learning and exploring new technologies
 - ⚡ Fun fact: away from the keyboard, you'll find me fishing or at the gym
 
-This portfolio is organised with [Feature-Sliced Design](https://github.com/raulvictorrosa/raulvictorrosa/blob/main/docs/decisions/adr005-organise-the-source-with-feature-sliced-design.md), checked by Steiger on every deploy.
+This portfolio is organised with [Feature-Sliced Design](https://github.com/raulvictorrosa/raulvictorrosa/blob/main/docs/decisions/adr005-organise-the-source-with-feature-sliced-design.md), checked by Steiger on every pull request.
 
 ## 🛠️ Tech Stack
 

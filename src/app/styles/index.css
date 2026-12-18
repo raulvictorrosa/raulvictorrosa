@@ -1,5 +1,10 @@
 @import "tailwindcss";
 
+/* Words in tests, such as "container", are not class names. */
+@source not "../../**/*.test.{ts,tsx}";
+@source not "../../../test";
+@source not "../../../.github";
+
 @custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
 
 :root {

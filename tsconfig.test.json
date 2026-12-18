@@ -1,0 +1,10 @@
+{
+  // Tests get their own project, so that Bun's types do not reach the code that runs in the browser.
+  "extends": "./tsconfig.app.json",
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.test.tsbuildinfo",
+    "types": ["vite/client", "bun"]
+  },
+  "include": ["src", "test"],
+  "exclude": []
+}
