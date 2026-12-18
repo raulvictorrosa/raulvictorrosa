@@ -36,7 +36,7 @@ its page until a second consumer needs it. Each slice exposes a public API in it
 
 ### Consequences
 
-* Good, because a module may only import from the layers below it, and the build enforces it.
+* Good, because a module may only import from the layers below it, and CI enforces it.
 * Good, because what is shared between pages is visible from the folder names.
 * Bad, because the content is no longer in one file: it is now in the entities, the technology
   filter and the education page.
@@ -44,8 +44,8 @@ its page until a second consumer needs it. Each slice exposes a public API in it
 
 ### Confirmation
 
-`bun run lint:fsd` runs Steiger with the recommended FSD rules. It is part of the build command in
-`vercel.json`, so a violation fails the deployment.
+`bun run lint:fsd` runs Steiger with the recommended FSD rules. It runs in GitHub Actions, so a
+violation blocks the merge (see [ADR006](adr006-test-with-bun-and-check-with-github-actions.md)).
 
 ## More Information
 

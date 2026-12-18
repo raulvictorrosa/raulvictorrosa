@@ -14,6 +14,8 @@ A responsive portfolio website built with React, Vite and TanStack Router.
 - **Architecture**: Feature-Sliced Design, checked by Steiger
 - **Code Quality**: Biome (linting & formatting)
 - **Package Manager**: Bun
+- **Tests**: `bun test` with Testing Library and happy-dom
+- **CI**: GitHub Actions
 
 ## ✨ Features
 
@@ -61,6 +63,7 @@ bun dev
 - `bun typecheck` - Type-check the app and the Vite configuration
 - `bun run build` - Type-check and build for production
 - `bun preview` - Preview production build
+- `bun run test` - Run the unit and component tests
 - `bun lint` - Run Biome linter
 - `bun lint:fix` - Fix linting issues
 - `bun lint:docs` - Lint the Markdown files
@@ -95,8 +98,8 @@ src/
 
 1. Push your code to GitHub
 2. Import project to [Vercel](https://vercel.com)
-3. Vercel detects Vite; `vercel.json` rewrites every route to `index.html` and runs the linters before the build,
-   so a lint error fails the deployment
+3. Vercel detects Vite; `vercel.json` rewrites every route to `index.html`. The type check, linters and tests run
+   in GitHub Actions and must pass before a pull request is merged
 
 ### Netlify
 
