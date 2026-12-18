@@ -8,6 +8,7 @@ on:
 permissions:
   contents: read
 
+# A new push cancels the run still going for the same branch or pull request.
 concurrency:
   group: ci-${{ github.ref }}
   cancel-in-progress: true

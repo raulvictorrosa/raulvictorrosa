@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
-/* Words in tests, such as "container", are not class names. */
+/* Tailwind reads every file looking for class names: skip tests and workflows, or their words become CSS.
+   These paths are relative to this file; the `@` alias does not work here. */
 @source not "../../**/*.test.{ts,tsx}";
 @source not "../../../test";
 @source not "../../../.github";
