@@ -1,6 +1,6 @@
 ---
 status: accepted
-date: 2026-12-20
+date: 2026-12-21
 decision-makers: Raul Rosa
 ---
 # Lint pull request titles with commitlint
@@ -15,11 +15,12 @@ should be checked, and where?
 ## Decision Drivers
 
 * Only what reaches `main` matters: the title, not the commits inside a branch.
-* No change to the branch ruleset, which already requires the `Lint and test` check.
+* Linting the title must not re-run the other checks, and editing the title must not either.
 * Few dependencies and no local git hooks.
 
 ## Considered Options
 
+* commitlint on the pull request title, in its own workflow
 * commitlint on the pull request title, as a step of the existing CI job
 * commitlint on every commit of the pull request
 * commitlint in a local `commit-msg` git hook (husky)
@@ -27,9 +28,9 @@ should be checked, and where?
 
 ## Decision Outcome
 
-Chosen option: "commitlint on the pull request title, as a step of the existing CI job", because the
-title is the only message that survives the squash, and a step in `Lint and test` needs no ruleset
-change.
+Chosen option: "commitlint on the pull request title, in its own workflow", because the title is the
+only message that survives the squash, and a workflow of its own runs in seconds without repeating
+the other checks.
 
 The config extends `@commitlint/config-conventional` and turns `subject-case` off (`[0]`). That rule
 forbids a capital first letter in the subject, and titles here start with one ("feat: Add icons").
@@ -41,20 +42,30 @@ Turning it off means both cases pass; it does not require a capital letter.
 * Good, because the pull request title is passed through an environment variable, so it is never
   interpolated into the shell command.
 * Bad, because two devDependencies are added (`@commitlint/cli` and `@commitlint/config-conventional`).
-* Bad, because the `edited` trigger runs the whole CI job again each time the title changes.
+* Good, because editing the title runs only this workflow, not the lint, type and test steps.
+* Bad, because the `Lint pull request title` check is not required by the branch ruleset, so a bad
+  title can still be merged until that check is added to it.
 
 ### Confirmation
 
-The `Lint pull request title` step in `.github/workflows/ci.yml` fails on a title such as `Add icons`
+The `Lint pull request title` check from `.github/workflows/pr-title.yml` fails on a title such as `Add icons`
 (`type-empty`, `subject-empty`) and passes on `feat: Add icons`.
 
 ## Pros and Cons of the Options
 
-### commitlint on the pull request title, as a step of the existing CI job
+### commitlint on the pull request title, in its own workflow
 
 * Good, because it checks exactly what becomes the commit on `main`.
-* Good, because it needs no ruleset change and no local setup.
+* Good, because it is independent of the other checks and fast: no other step waits for it, and a
+  title edit re-runs only this one.
+* Bad, because it installs the dependencies in a second job.
 * Bad, because the feedback comes on the pull request, not at `git commit`.
+
+### commitlint on the pull request title, as a step of the existing CI job
+
+* Good, because the ruleset already requires that check.
+* Bad, because every title edit re-runs the whole job (lint, types, tests, build).
+* Bad, because a title error shows up mixed with the other steps.
 
 ### commitlint on every commit of the pull request
 
