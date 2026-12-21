@@ -32,9 +32,8 @@ Chosen option: "commitlint on the pull request title, in its own workflow", beca
 only message that survives the squash, and a workflow of its own runs in seconds without repeating
 the other checks.
 
-The config extends `@commitlint/config-conventional` and turns `subject-case` off (`[0]`). That rule
-forbids a capital first letter in the subject, and titles here start with one ("feat: Add icons").
-Turning it off means both cases pass; it does not require a capital letter.
+The config extends `@commitlint/config-conventional` with no rule of its own. Its `subject-case`
+rule rejects a subject that starts with a capital letter, so titles are written like `feat: add icons`.
 
 ### Consequences
 
@@ -48,8 +47,8 @@ Turning it off means both cases pass; it does not require a capital letter.
 
 ### Confirmation
 
-The `Lint pull request title` check from `.github/workflows/pr-title.yml` fails on a title such as `Add icons`
-(`type-empty`, `subject-empty`) and passes on `feat: Add icons`.
+The `Lint pull request title` check from `.github/workflows/pr-title.yml` fails on a title such as `add icons`
+(`type-empty`, `subject-empty`) and passes on `feat: add icons`.
 
 ## Pros and Cons of the Options
 

@@ -21,6 +21,7 @@
         "@biomejs/biome": "2.6.11",
         "@commitlint/cli": "21.3.0",
         "@commitlint/config-conventional": "21.3.0",
+        "@commitlint/types": "21.3.0",
         "@feature-sliced/steiger-plugin": "0.8.2",
         "@happy-dom/global-registrator": "21.0.4",
         "@tanstack/react-router-devtools": "1.167.5",
