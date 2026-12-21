@@ -1,0 +1,24 @@
+name: Release
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-please
+  cancel-in-progress: false
+
+jobs:
+  release-please:
+    name: Release Please
+    runs-on: ubuntu-latest
+    steps:
+      # Opens or updates the release pull request. Merging it creates the tag and the GitHub release.
+      # A personal access token is needed: a pull request opened with GITHUB_TOKEN does not trigger
+      # the CI workflows, so the required "Lint and test" check would never run on it.
+      - uses: googleapis/release-please-action@27f1e904f8f8f51ba798e71484ab92895a74d0dc # v5.0.4
+        with:
+          token: ${{ secrets.RELEASE_PLEASE_TOKEN }}

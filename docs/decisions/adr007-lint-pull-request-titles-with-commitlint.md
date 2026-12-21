@@ -43,8 +43,8 @@ Turning it off means both cases pass; it does not require a capital letter.
   interpolated into the shell command.
 * Bad, because two devDependencies are added (`@commitlint/cli` and `@commitlint/config-conventional`).
 * Good, because editing the title runs only this workflow, not the lint, type and test steps.
-* Bad, because the `Lint pull request title` check is not required by the branch ruleset, so a bad
-  title can still be merged until that check is added to it.
+* Good, because the branch ruleset requires the `Lint pull request title` check, so a bad title
+  cannot be merged.
 
 ### Confirmation
 

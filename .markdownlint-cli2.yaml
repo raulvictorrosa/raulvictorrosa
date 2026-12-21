@@ -6,3 +6,12 @@ config:
   default: true
   # Allow long lines. Links and sentences often do not fit in 80 characters.
   MD013: false
+# release-please writes CHANGELOG.md: double blank lines, and "Features" or "Bug Fixes" once per version.
+overrides:
+  - filter:
+      - "CHANGELOG.md"
+    combine: merge
+    config:
+      MD012: false
+      MD024:
+        siblings_only: true
