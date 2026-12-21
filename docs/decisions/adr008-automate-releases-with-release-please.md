@@ -29,9 +29,10 @@ be produced?
 
 ## Considered Options
 
-* release-please
-* git-cliff
-* `gh release create --generate-notes`
+* [release-please](https://github.com/googleapis/release-please)
+* [Changesets](https://github.com/changesets/changesets)
+* [git-cliff](https://git-cliff.org)
+* [`gh release create --generate-notes`](https://cli.github.com/manual/gh_release_create)
 * Tags and changelog by hand
 
 ## Decision Outcome
@@ -66,6 +67,17 @@ After a `feat` or `fix` reaches `main`, the `Release` workflow opens a release p
 * Good, because it needs no dependency in the project: it runs as a GitHub Action.
 * Good, because the release pull request previews the version and the notes.
 * Bad, because it depends on a token and follows its own changelog format.
+
+### Changesets
+
+Each pull request adds a small file in `.changeset/` with the kind of version bump and the text of the
+change. A release pull request gathers those files.
+
+* Good, because one change can raise several packages differently, with a longer text written for
+  users. It suits monorepos.
+* Bad, because every pull request that should be released needs that extra file, although the title
+  already says the same.
+* Bad, because it adds a devDependency, and this repository has one package that is not published.
 
 ### git-cliff
 
