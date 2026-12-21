@@ -44,6 +44,15 @@ merging that pull request is the whole release: it updates `CHANGELOG.md` and th
 Only `feat`, `fix` and breaking changes open a release pull request. `chore`, `docs`, `ci` and
 `refactor` alone do not.
 
+### Major versions
+
+A major version is never raised on its own: a change has to be declared as breaking.
+
+* With release-please, the commit says so, with `!` after the type (`feat!: redesign the site`) or
+  with a `BREAKING CHANGE:` footer in the body of the squash commit.
+* With Changesets, the file added by the pull request says so, by choosing `major` for the package.
+  It does not read the `!` of the commit.
+
 ### Consequences
 
 * Good, because releasing is reviewing and merging a pull request.
