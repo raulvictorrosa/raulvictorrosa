@@ -1,0 +1,74 @@
+<!doctype html>
+<!--
+  Source of public/og-image.png, the image shown when the site's link is shared.
+  Colours and fonts follow the dark theme in src/app/styles/index.css.
+  After editing, render it again from the repository root (macOS):
+
+  "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --hide-scrollbars \
+    --force-device-scale-factor=1 --window-size=1200,630 --virtual-time-budget=10000 \
+    --screenshot="$PWD/public/og-image.png" "file://$PWD/docs/og-image.html"
+-->
+<html lang="en">
+  <meta charset="utf-8" />
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Atkinson+Hyperlegible+Next:wght@400;600&display=swap"
+  />
+  <style>
+    * {
+      margin: 0;
+      box-sizing: border-box;
+    }
+    body {
+      display: flex;
+      align-items: center;
+      gap: 64px;
+      width: 1200px;
+      height: 630px;
+      overflow: hidden;
+      padding: 80px;
+      border-bottom: 20px solid #8aa2ff;
+      background: #0a0f24;
+      color: #eef0fa;
+      font-family: "Atkinson Hyperlegible Next", sans-serif;
+    }
+    div {
+      flex: 1;
+    }
+    h1 {
+      margin: 24px 0;
+      font-family: "Bricolage Grotesque", sans-serif;
+      font-size: 82px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.05;
+    }
+    p {
+      color: #a9b0d0;
+      font-size: 36px;
+    }
+    .name {
+      color: #8aa2ff;
+      font-weight: 600;
+    }
+    .url {
+      margin-top: 64px;
+      font-size: 28px;
+    }
+    img {
+      width: 336px;
+      height: 420px;
+      border-radius: 24px;
+      object-fit: cover;
+    }
+  </style>
+  <body>
+    <div>
+      <p class="name">Raul Rosa</p>
+      <h1>Senior Frontend<br />Engineer</h1>
+      <p>React and TypeScript · Lisbon</p>
+      <p class="url">raulrosa.vercel.app</p>
+    </div>
+    <img src="https://github.com/raulvictorrosa.png?size=800" alt="" />
+  </body>
+</html>
