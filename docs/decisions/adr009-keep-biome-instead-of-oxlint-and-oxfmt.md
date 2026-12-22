@@ -91,8 +91,8 @@ far larger than this project.
 
 Drawbacks of both Oxc options:
 
-* CSS and JSON files are formatted but not linted: generic font family, duplicate property, unknown
-  property and duplicate key problems are not reported.
+* With Oxc, CSS and JSON files would be formatted but no longer linted: generic font family, duplicate
+  property, unknown property and duplicate key problems would go unreported.
 * Two dependencies and two configuration files.
 * `react/rules-of-hooks` has to be off in `src/app/routes`, where it reports the hooks used in the
   `component` option of TanStack Router.
